@@ -317,6 +317,160 @@
       "id": "eink-q-p0-72b3300ddc579ae1-p0",
       "toNode": "72b3300ddc579ae1",
       "toSide": "left"
+    },
+    {
+      "fromNode": "size",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "size-p1-3ef3cba0074fdca4-p1",
+      "label": "answers",
+      "toNode": "3ef3cba0074fdca4",
+      "toParagraph": 0,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "size",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "size-p2-power-p2",
+      "label": "depends on",
+      "toNode": "power",
+      "toParagraph": 1,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "size",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "size-p4-buy-p0",
+      "label": "test on",
+      "toNode": "buy",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "folds",
+      "fromSide": "right",
+      "id": "folds-p0-3ef3cba0074fdca4-p2",
+      "label": "answers",
+      "toNode": "3ef3cba0074fdca4",
+      "toParagraph": 1,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "buy",
+      "fromSide": "right",
+      "id": "buy-p0-cbfd22908d319fb5-p0",
+      "label": "for",
+      "toNode": "cbfd22908d319fb5",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "buy",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "buy-p4-risks-p1",
+      "label": "tests",
+      "toNode": "risks",
+      "toParagraph": 0,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "start",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "start-p1-cbfd22908d319fb5-p0",
+      "label": "answers",
+      "toNode": "cbfd22908d319fb5",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "start",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "start-p4-eink-link-p0",
+      "toNode": "eink-link",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "start",
+      "fromParagraph": 5,
+      "fromSide": "right",
+      "id": "start-p6-72b3300ddc579ae1-p0",
+      "label": "wireless part",
+      "toNode": "72b3300ddc579ae1",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-2",
+      "fromSide": "right",
+      "id": "reply-2-p0-reply-1-p0",
+      "label": "then",
+      "toNode": "reply-1",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-2",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "reply-2-p1-3ef3cba0074fdca4-p0",
+      "toNode": "3ef3cba0074fdca4",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-2",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "reply-2-p2-size-p0",
+      "toNode": "size",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-2",
+      "fromParagraph": 2,
+      "fromSide": "right",
+      "id": "reply-2-p3-folds-p0",
+      "toNode": "folds",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-2",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "reply-2-p4-buy-p0",
+      "toNode": "buy",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-2",
+      "fromParagraph": 4,
+      "fromSide": "right",
+      "id": "reply-2-p5-start-p0",
+      "toNode": "start",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-2",
+      "fromParagraph": 5,
+      "fromSide": "right",
+      "id": "reply-2-p6-72b3300ddc579ae1-p0",
+      "toNode": "72b3300ddc579ae1",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-2",
+      "fromParagraph": 6,
+      "fromSide": "right",
+      "id": "reply-2-p7-bfb5176366467b73-p0",
+      "toNode": "bfb5176366467b73",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-2",
+      "fromParagraph": 7,
+      "fromSide": "right",
+      "id": "reply-2-p8-cbfd22908d319fb5-p0",
+      "toNode": "cbfd22908d319fb5",
+      "toSide": "left"
     }
   ],
   "nodes": [
@@ -349,6 +503,26 @@
       "width": 640,
       "x": -120,
       "y": 1644
+    },
+    {
+      "height": 1704,
+      "id": "b4b365a8ddfb50b8",
+      "label": "Board and size",
+      "notegraphKind": "column",
+      "type": "group",
+      "width": 640,
+      "x": 1160,
+      "y": 4200
+    },
+    {
+      "height": 1704,
+      "id": "b758c9691c1fad1f",
+      "label": "Next steps",
+      "notegraphKind": "column",
+      "type": "group",
+      "width": 640,
+      "x": 2440,
+      "y": 3348
     },
     {
       "height": 660,
@@ -441,11 +615,7 @@
       "height": 372,
       "id": "phone-check",
       "inputFile": "./logs/phone-check.log",
-      "sessions": {
-        "2026-12-17T22:13:54Z": {
-          "text": "# Plug the phone in with USB debugging on, then click Run, or: sh ./logs/phone-check.log\n{\n  adb shell getprop ro.product.model\n  adb shell getprop ro.build.version.incremental\n  adb shell dumpsys battery\n  adb shell dumpsys batterystats --charged | grep -iE \"discharge|screen off|time on battery|estimated battery capacity\" | head -n 40\n  exit\n} > \"$0\" 2>&1"
-        }
-      },
+      "sessions": {},
       "title": "Phone check: battery baseline",
       "type": "log",
       "width": 400,
@@ -504,7 +674,7 @@
       "y": 852
     },
     {
-      "color": "1",
+      "color": "4",
       "height": 300,
       "id": "3ef3cba0074fdca4",
       "text": "Pixel 8a is promising but from teardowns the mainboard footprint is about the same as the phone. A primary goal is to make the minimal device as small as posible, smaller than a regular phone.\nThe pixel folding phones may be promising. I want to use RCS texting so it probably has to be graphene, but other brands with good update support might be worth looking into.",
@@ -525,7 +695,7 @@
       "y": 1704
     },
     {
-      "color": "1",
+      "color": "4",
       "height": 204,
       "id": "cbfd22908d319fb5",
       "text": "I have the metalio device and a working backup phone. I want to start with a screen broken device and go from there. Ideally the software for using the metalio as a display can be developed with my backup phone.",
@@ -544,6 +714,59 @@
       "width": 400,
       "x": 640,
       "y": 2556
+    },
+    {
+      "height": 564,
+      "id": "size",
+      "text": "Most of a Pixel's footprint is battery, not board. The main logic board sits at the top, the battery fills the middle, and a small sub-board with the USB-C port sits at the bottom on a flex cable.\nSo the size is mostly set by the battery you choose. With no big display to feed, a cell around half the size might still last days; the battery baseline will tell.\nA pager layout: main board, the USB-C sub-board moved next to it on its flex (or an extension), and a smaller pouch cell stacked under the board. My rough guess is nearer 75 × 90 mm than the phone's 72 × 150, but measure the bare board on the broken donor before designing around it.\nUnknown: whether the phone accepts a different battery cell. Test that early on the broken donor, since the whole size plan depends on it.",
+      "title": "Making it smaller",
+      "type": "text",
+      "width": 400,
+      "x": 1280,
+      "y": 4260
+    },
+    {
+      "color": "5",
+      "height": 660,
+      "id": "folds",
+      "text": "Folds don't shrink the footprint: folded they're normal-phone size (Pixel 10 Pro Fold: 155 × 76 × 10 mm), the battery is split across both halves, and there are two screens and a hinge to deal with.\nWhere folds do help: broken inner screens are common, so cheap cracked units are easy to find, and GrapheneOS supports them.\nRCS doesn't force GrapheneOS: Google Messages does RCS on most stock Android phones. On GrapheneOS it works today through sandboxed Google Play, and GrapheneOS showed its own RCS app in November 2026.\nOther brands: Fairphone is built for repair and lets you unlock the bootloader; the Motorola Signature 27 is due to be the first non-Pixel with official GrapheneOS, expected 2027. US Samsung phones can't unlock their bootloader.\nMy suggestion: stay with a Pixel. Which model matters less for size than the battery does.\nSources: ifixit.com (Pixel 10 Pro Fold), 9to5google.com (GrapheneOS RCS, Nov 2026), privacyguides.org (Motorola Signature 27).",
+      "title": "Folds, RCS and other brands",
+      "type": "text",
+      "width": 400,
+      "x": 1280,
+      "y": 5112
+    },
+    {
+      "color": "2",
+      "height": 468,
+      "id": "buy",
+      "text": "Buy an unlocked Pixel, not a Verizon one: Verizon Pixels can't unlock the bootloader, so they can't run GrapheneOS.\nInstalling GrapheneOS needs OEM unlocking turned on in Settings, which needs a usable screen. Easiest is a cracked unit whose touch still works.\nIf the screen is fully dead: a Pixel 8 or newer can show its screen on a USB-C monitor, and with a USB-C hub, mouse and keyboard you should be able to get through setup that way. I haven't confirmed that works during first-time setup.\nA dead-screen unit also tests the biggest risk early: whether the phone runs happily without a working panel.",
+      "title": "Buying the broken donor",
+      "type": "text",
+      "width": 400,
+      "x": 2560,
+      "y": 3408
+    },
+    {
+      "height": 492,
+      "id": "start",
+      "text": "Yes, this works on the backup phone. The phone side needs Android 11 or newer (for Shizuku without root) and USB host support, which most phones have.\n- [ ] Build and flash the Metalio's stock firmware from source, to prove the toolchain.\n- [ ] Add a test mode to the firmware: a computer sends an image over USB and the reader shows it.\n- [ ] Phone app mirrors its own screen to the reader over USB. Simplest first win.\n- [ ] Switch to a separate virtual display running an e-ink launcher (through Shizuku), and send touches back.\n- [ ] Add Wi-Fi as a second link using the same frame format. Bluetooth LE is too slow for whole frames.",
+      "title": "Metalio display: build it on the backup phone",
+      "type": "text",
+      "width": 400,
+      "x": 2560,
+      "y": 4260
+    },
+    {
+      "color": "3",
+      "height": 684,
+      "id": "reply-2",
+      "text": "The board isn't what makes the phone big: the battery is. A smaller battery stacked under the board is the way to get well under phone size, and folds don't help with that. You can build the whole Metalio display side on your backup phone now.\nHow to get it smaller\nFolds, RCS and other brands\nWhat to watch for when buying the broken donor\nThe Metalio steps, in order, on the backup phone\nUSB-C first, then Wi-Fi, fits: the Metalio's USB-C already carries data (it shows up as a USB disk), so the phone can drive it as a USB host.\nRepurposing the frame for antennas is fine. Check signal strength before and after cutting, so you know what the change cost.\nWhich phone is the backup, and which Android version? That decides whether Shizuku works on it as is.\nOrange is still risks, and cyan is researched facts with sources.",
+      "title": "Reply 2: battery sets the size, start on the backup phone",
+      "type": "text",
+      "width": 400,
+      "x": 3200,
+      "y": 852
     }
   ],
   "notegraph": {
@@ -552,7 +775,7 @@
       "height": 852,
       "width": 640
     },
-    "open": [ "3ef3cba0074fdca4", "cbfd22908d319fb5", "72b3300ddc579ae1", "eink-q", "reply-1", "metalio", "eink-link", "steps", "phone-check", "power"]
+    "open": [ "reply-2", "3ef3cba0074fdca4", "cbfd22908d319fb5", "72b3300ddc579ae1", "eink-q", "reply-1", "metalio", "eink-link", "steps", "phone-check"]
   },
   "settings": {
     "note_width": 50
