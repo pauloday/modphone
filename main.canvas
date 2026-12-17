@@ -278,6 +278,45 @@
       "id": "reply-1-p11-3ea49d8f8fa87a11-p0",
       "toNode": "3ea49d8f8fa87a11",
       "toSide": "left"
+    },
+    {
+      "fromNode": "9d00bc1c0be29c3a",
+      "fromParagraph": 5,
+      "fromSide": "right",
+      "id": "9d00bc1c0be29c3a-p6-e16afa892c8523dc-p0",
+      "toNode": "e16afa892c8523dc",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "donor",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "donor-p1-3ef3cba0074fdca4-p0",
+      "toNode": "3ef3cba0074fdca4",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "risks",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "risks-p4-bfb5176366467b73-p0",
+      "toNode": "bfb5176366467b73",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "steps",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "steps-p1-cbfd22908d319fb5-p0",
+      "toNode": "cbfd22908d319fb5",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "eink-q",
+      "fromSide": "right",
+      "id": "eink-q-p0-72b3300ddc579ae1-p0",
+      "toNode": "72b3300ddc579ae1",
+      "toSide": "left"
     }
   ],
   "nodes": [
@@ -402,7 +441,11 @@
       "height": 372,
       "id": "phone-check",
       "inputFile": "./logs/phone-check.log",
-      "sessions": {},
+      "sessions": {
+        "2026-12-17T22:13:54Z": {
+          "text": "# Plug the phone in with USB debugging on, then click Run, or: sh ./logs/phone-check.log\n{\n  adb shell getprop ro.product.model\n  adb shell getprop ro.build.version.incremental\n  adb shell dumpsys battery\n  adb shell dumpsys batterystats --charged | grep -iE \"discharge|screen off|time on battery|estimated battery capacity\" | head -n 40\n  exit\n} > \"$0\" 2>&1"
+        }
+      },
       "title": "Phone check: battery baseline",
       "type": "log",
       "width": 400,
@@ -459,14 +502,59 @@
       "width": 400,
       "x": 1920,
       "y": 852
+    },
+    {
+      "color": "1",
+      "height": 300,
+      "id": "3ef3cba0074fdca4",
+      "text": "Pixel 8a is promising but from teardowns the mainboard footprint is about the same as the phone. A primary goal is to make the minimal device as small as posible, smaller than a regular phone.\nThe pixel folding phones may be promising. I want to use RCS texting so it probably has to be graphene, but other brands with good update support might be worth looking into.",
+      "title": "Phone board pick",
+      "type": "text",
+      "width": 400,
+      "x": 640,
+      "y": 1704
+    },
+    {
+      "height": 180,
+      "id": "bfb5176366467b73",
+      "text": "I think for the metal segments of the frame which make up the antenna I'm fine with risking making a new one or chopping the frame up and repurposing it.",
+      "title": "antenna",
+      "type": "text",
+      "width": 400,
+      "x": 1920,
+      "y": 1704
+    },
+    {
+      "color": "1",
+      "height": 204,
+      "id": "cbfd22908d319fb5",
+      "text": "I have the metalio device and a working backup phone. I want to start with a screen broken device and go from there. Ideally the software for using the metalio as a display can be developed with my backup phone.",
+      "title": "where I'm at",
+      "type": "text",
+      "width": 400,
+      "x": 1920,
+      "y": 2556
+    },
+    {
+      "height": 252,
+      "id": "72b3300ddc579ae1",
+      "text": "Wireless and via USB-C. Pogo pins are interesting but unless the metalio supports them let's shelf the idea in favor of usb plug.\nThe screenless module should attach to the screen and make one unified module. For prototyping this will probably just be a rubber band.",
+      "title": "screen attachment",
+      "type": "text",
+      "width": 400,
+      "x": 640,
+      "y": 2556
     }
   ],
   "notegraph": {
-    "edited": [ "e16afa892c8523dc", "9d00bc1c0be29c3a"],
+    "edited": [ "72b3300ddc579ae1", "cbfd22908d319fb5", "bfb5176366467b73", "3ef3cba0074fdca4", "e16afa892c8523dc", "9d00bc1c0be29c3a"],
     "grid": {
       "height": 852,
       "width": 640
     },
-    "open": [ "reply-1", "e16afa892c8523dc", "9d00bc1c0be29c3a"]
+    "open": [ "3ef3cba0074fdca4", "cbfd22908d319fb5", "72b3300ddc579ae1", "eink-q", "reply-1", "metalio", "eink-link", "steps", "phone-check", "power"]
+  },
+  "settings": {
+    "note_width": 50
   }
 }
