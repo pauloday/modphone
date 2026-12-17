@@ -1,0 +1,472 @@
+{
+  "edges": [
+    {
+      "fromNode": "plan",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "plan-p1-steps-p0",
+      "label": "starts with",
+      "toNode": "steps",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "plan",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "plan-p2-eink-link-p0",
+      "toNode": "eink-link",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "plan",
+      "fromParagraph": 2,
+      "fromSide": "right",
+      "id": "plan-p3-lcd-p0",
+      "toNode": "lcd",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "plan",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "plan-p4-risks-p0",
+      "toNode": "risks",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "plan",
+      "fromParagraph": 5,
+      "fromSide": "right",
+      "id": "plan-p6-e16afa892c8523dc-p10",
+      "label": "for",
+      "toNode": "e16afa892c8523dc",
+      "toParagraph": 9,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "steps",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "steps-p1-donor-p0",
+      "toNode": "donor",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "steps",
+      "fromParagraph": 2,
+      "fromSide": "right",
+      "id": "steps-p3-phone-check-p0",
+      "toNode": "phone-check",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "steps",
+      "fromParagraph": 5,
+      "fromSide": "right",
+      "id": "steps-p6-metalio-p0",
+      "toNode": "metalio",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "metalio",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "metalio-p1-9d00bc1c0be29c3a-p5",
+      "label": "but",
+      "toNode": "9d00bc1c0be29c3a",
+      "toParagraph": 4,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "metalio",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "metalio-p2-eink-link-p0",
+      "label": "how",
+      "toNode": "eink-link",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "eink-link",
+      "fromParagraph": 4,
+      "fromSide": "right",
+      "id": "eink-link-p5-eink-q-p0",
+      "toNode": "eink-q",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "eink-q",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "eink-q-p1-9d00bc1c0be29c3a-p3",
+      "label": "powered by phone",
+      "toNode": "9d00bc1c0be29c3a",
+      "toParagraph": 2,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "donor",
+      "fromSide": "right",
+      "id": "donor-p0-9d00bc1c0be29c3a-p6",
+      "label": "board for",
+      "toNode": "9d00bc1c0be29c3a",
+      "toParagraph": 5,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "risks",
+      "fromParagraph": 4,
+      "fromSide": "right",
+      "id": "risks-p5-9d00bc1c0be29c3a-p6",
+      "label": "but",
+      "toNode": "9d00bc1c0be29c3a",
+      "toParagraph": 5,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "risks",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "risks-p1-donor-p4",
+      "label": "second donor",
+      "toNode": "donor",
+      "toParagraph": 3,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "power",
+      "fromSide": "right",
+      "id": "power-p0-9d00bc1c0be29c3a-p4",
+      "label": "about",
+      "toNode": "9d00bc1c0be29c3a",
+      "toParagraph": 3,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "power",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "power-p2-phone-check-p0",
+      "label": "measure with",
+      "toNode": "phone-check",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "lcd",
+      "fromSide": "right",
+      "id": "lcd-p0-e16afa892c8523dc-p9",
+      "label": "for",
+      "toNode": "e16afa892c8523dc",
+      "toParagraph": 8,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "donor",
+      "fromSide": "right",
+      "id": "donor-p0-3ea49d8f8fa87a11-p0",
+      "toNode": "3ea49d8f8fa87a11",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "eink-q",
+      "fromSide": "right",
+      "id": "eink-q-p0-3ea49d8f8fa87a11-p0",
+      "toNode": "3ea49d8f8fa87a11",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromSide": "right",
+      "id": "reply-1-p0-e16afa892c8523dc-p0",
+      "label": "answers",
+      "toNode": "e16afa892c8523dc",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "reply-1-p1-9d00bc1c0be29c3a-p5",
+      "toNode": "9d00bc1c0be29c3a",
+      "toParagraph": 4,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "reply-1-p2-plan-p0",
+      "toNode": "plan",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 2,
+      "fromSide": "right",
+      "id": "reply-1-p3-steps-p0",
+      "toNode": "steps",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "reply-1-p4-metalio-p0",
+      "toNode": "metalio",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 4,
+      "fromSide": "right",
+      "id": "reply-1-p5-eink-link-p0",
+      "toNode": "eink-link",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 5,
+      "fromSide": "right",
+      "id": "reply-1-p6-donor-p0",
+      "toNode": "donor",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 6,
+      "fromSide": "right",
+      "id": "reply-1-p7-risks-p0",
+      "toNode": "risks",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 7,
+      "fromSide": "right",
+      "id": "reply-1-p8-power-p0",
+      "toNode": "power",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 8,
+      "fromSide": "right",
+      "id": "reply-1-p9-lcd-p0",
+      "toNode": "lcd",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 9,
+      "fromSide": "right",
+      "id": "reply-1-p10-phone-check-p0",
+      "toNode": "phone-check",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 10,
+      "fromSide": "right",
+      "id": "reply-1-p11-eink-q-p0",
+      "toNode": "eink-q",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 10,
+      "fromSide": "right",
+      "id": "reply-1-p11-3ea49d8f8fa87a11-p0",
+      "toNode": "3ea49d8f8fa87a11",
+      "toSide": "left"
+    }
+  ],
+  "nodes": [
+    {
+      "height": 1704,
+      "id": "d3159f6341f36ea3",
+      "label": "Plan",
+      "notegraphKind": "column",
+      "type": "group",
+      "width": 640,
+      "x": 2440,
+      "y": 792
+    },
+    {
+      "height": 2556,
+      "id": "b6bb2ed2f6016319",
+      "label": "E-ink screen",
+      "notegraphKind": "column",
+      "type": "group",
+      "width": 640,
+      "x": 1160,
+      "y": 792
+    },
+    {
+      "height": 3408,
+      "id": "28eb77558c770b8e",
+      "label": "Phone board",
+      "notegraphKind": "column",
+      "type": "group",
+      "width": 640,
+      "x": -120,
+      "y": 1644
+    },
+    {
+      "height": 660,
+      "id": "9d00bc1c0be29c3a",
+      "notegraphBorder": "chamfer",
+      "text": "want to investigate using a screenless (or simple lcd) modded flagship-ish phone in a small case.\nScreen will be a tiny ereader or custom screen device.\nPhone has battery for screen device. Initially will just use a 3rd party device (Metalio EINK4 Plus).\nFocus is on phone part having relatively huge battery life and basic function (call, text, maybe navigation/camera) with a basic alphanumeric lcd. Displays are the biggest power draw for phones usually so battery doesn't actaully have to be that huge.\nereader/screen gives full android experience, with eink optimized interface. Effectively an external monitor for the phone. Probably some kind of custom launcher per screen (lcd will probably be displaying widgets only).\nphone will use a board from an existing phone. want graphene (ideal) or lineage support. hopefully with screen removed can make it a lot smaller, closer to the footprint of the metalio eink4 plus.",
+      "title": "note dump",
+      "type": "text",
+      "width": 400,
+      "x": 0,
+      "y": 852
+    },
+    {
+      "height": 684,
+      "id": "e16afa892c8523dc",
+      "text": "## Context\nI use my phone too much and don't want a new one. However modern life kind of requires an android or iphone (not really but it's way easier to have access).\nMost phones available are too big and aimed at use cases I don't want to participate in very often.\nE-waste and overproduction/consumption is destroying my habitat and I want to avoid participating in it. We already have too many phones, I want to reuse/repair/upcycle existing ones.\n## Goals\n- Recycle existing phone hardware into a module akin to a pager, with a simple alphanumeric lcd.\n- This module can have screens attached to it (initially a Metalio EINK4 Plus) to fulfill different use cases\n- A e-reader screen for regular use (looking up stuff online, maps, text/calls), \n- base lcd for basic calls/texting/camera\n- a full color screen for a regular phone stuff",
+      "title": "goals and context",
+      "type": "text",
+      "width": 400,
+      "x": 640,
+      "y": 852
+    },
+    {
+      "color": "5",
+      "height": 636,
+      "id": "metalio",
+      "text": "It is not an Android device. It runs an ESP32-S31 microcontroller (200 MHz, 16 MB flash, PSRAM), so it can't run apps or a launcher itself.\nThat still fits your design: make it a dumb display. The phone draws the e-ink UI and sends finished frames; the reader only puts pixels on the panel and sends touches back.\nIn its favour: open MIT-licensed firmware (CloudZao/Metalio-E-INK4-Plus on GitHub, built with ESP-IDF, panel driven by the open EPDiy library), capacitive touch, high-speed USB, Wi-Fi and Bluetooth.\nPanel 4.7\" 1216×684 (297 ppi) with frontlight, 2000 mAh battery, 122 × 71 × 7.8 mm, about 110 g, about $110.\nIt has no DisplayPort or HDMI input, so the Pixel's built-in \"external monitor\" output can't drive it directly.\nSources: circuitdigest.com (Metalio E-Ink4 Plus open-source e-reader on ESP32-S31), comparisontabl.es (Metalio E Ink 4 Plus), blog.the-ebook-reader.com.",
+      "title": "Metalio EINK4 Plus: what it really is",
+      "type": "text",
+      "width": 400,
+      "x": 1280,
+      "y": 852
+    },
+    {
+      "height": 540,
+      "id": "eink-link",
+      "text": "Phone side: an app creates an Android virtual display at the panel's size (684×1216 portrait), runs an e-ink launcher on it, and reads each frame it draws.\nLetting other apps open on that virtual display needs shell-level permission. Shizuku gives that without root; the SideScreen app and scrcpy's --new-display already work this way.\nFrames get reduced to 16 greys or black and white, and only changed rectangles are sent. A full black-and-white frame is about 100 KB, which is nothing over USB.\nReader side: new firmware that receives rectangles, picks the refresh mode (fast partial vs full clear to remove ghosting), and sends touch events back for the phone to inject.\nStart over a USB-C cable: fastest, simplest, and the same cable can carry power from the phone. Wireless (BLE or Wi-Fi) can come later.",
+      "title": "How the phone drives the e-ink",
+      "type": "text",
+      "width": 400,
+      "x": 1280,
+      "y": 1704
+    },
+    {
+      "color": "6",
+      "height": 324,
+      "id": "eink-q",
+      "text": "Cable or pogo-pin connector: power and data in one, fast refreshes, no radio cost. Reader can run with its own battery removed or as a backup.\nWireless (BLE or Wi-Fi) with its own battery: you can use the reader without the phone in hand, but every refresh costs radio power on both ends and it is slower.\nBoth: cable when docked to the module, wireless when apart. Most work, build it last.",
+      "title": "How should the e-ink attach?",
+      "type": "text",
+      "width": 400,
+      "x": 1280,
+      "y": 2556
+    },
+    {
+      "color": "6",
+      "height": 492,
+      "id": "donor",
+      "text": "Pixel 8a (my pick): GrapheneOS support until at least May 2031, USB-C display output works, 4492 mAh, cheap used.\nPixel 9a: support until April 2032 and 5100 mAh, but costs more used.\nPixel 6a or 7a: cheapest, but support ends July 2027 and May 2028, too soon for a build meant to last.\nBuy cracked-screen units where you can: the screen is the part you're removing anyway, which fits the upcycle goal.\nLineageOS would open up other phones (Fairphone is designed to be repaired), but GrapheneOS stays Pixel-only until its Motorola partnership ships, expected 2027.\nSource: grapheneos.org FAQ, device support table.",
+      "title": "Which phone board?",
+      "type": "text",
+      "width": 400,
+      "x": 0,
+      "y": 1704
+    },
+    {
+      "color": "2",
+      "height": 708,
+      "id": "risks",
+      "text": "Booting with no panel: I couldn't confirm that a Pixel boots and keeps a working display stack with the panel unplugged. Test on a second, cracked donor before cutting anything.\nUnlocking: after a reboot GrapheneOS needs the PIN before anything decrypts. With no screen you need another way in, like the e-ink working at the lock screen or a pre-authorised USB debugging link.\nOn Pixels the fingerprint, proximity and light sensors sit under or with the display. Expect to lose fingerprint unlock and in-call proximity.\nThe antennas are segments of the metal frame. Cutting or replacing the frame will ruin cell and GPS reception, so plan to keep the frame.\nSize: the battery covers most of the phone's footprint, so dropping the screen mainly saves 1 to 2 mm of thickness. Getting near the Metalio's footprint means stacking the board over the battery (a thicker, shorter pager) or a smaller battery, which works against battery life.\nHeat: the display assembly helps spread heat. The case has to take that job over.",
+      "title": "Risks: removing the screen",
+      "type": "text",
+      "width": 400,
+      "x": 0,
+      "y": 2556
+    },
+    {
+      "height": 468,
+      "id": "power",
+      "text": "Your read is right: with the display off, a phone mostly pays for the modem, Wi-Fi and Bluetooth scanning, and background apps.\nRough guess, not measured: a Pixel 8a on GrapheneOS idles at around 1% an hour with the screen off, so 3 to 5 days of standby. Pixel modems have a reputation for weaker idle efficiency than Qualcomm's. The phone check will give a real number.\nBiggest levers: few background apps, LTE only, Wi-Fi off when away, and the e-ink link idle unless it is in use.\nCharging the reader from the phone moves power around but doesn't add any. Powering it only while in use keeps the phone's standby long.",
+      "title": "Battery life: where the power goes",
+      "type": "text",
+      "width": 400,
+      "x": 0,
+      "y": 3408
+    },
+    {
+      "defaults": "# Plug the phone in with USB debugging on, then click Run, or: sh ./logs/phone-check.log\n{\n  adb shell getprop ro.product.model\n  adb shell getprop ro.build.version.incremental\n  adb shell dumpsys battery\n  adb shell dumpsys batterystats --charged | grep -iE \"discharge|screen off|time on battery|estimated battery capacity\" | head -n 40\n  exit\n} > \"$0\" 2>&1",
+      "executable": true,
+      "height": 372,
+      "id": "phone-check",
+      "inputFile": "./logs/phone-check.log",
+      "sessions": {},
+      "title": "Phone check: battery baseline",
+      "type": "log",
+      "width": 400,
+      "x": 0,
+      "y": 4260
+    },
+    {
+      "height": 468,
+      "id": "lcd",
+      "text": "Use a Sharp Memory LCD (for example the 2.7\" 400×240 LS027B7DH01): reflective, readable in sun, and it holds an image on microwatts. It can show widgets, which a character LCD can't.\nDrive it from a small microcontroller: an nRF52840 over Bluetooth LE, or an RP2040 over USB. A phone app pushes widget images and text; the board sends button presses back.\nWith no touchscreen, calls and texts need physical buttons: answer and hang up, up, down, select.\nTry the feel with no hardware work: a Bangle.js 2 watch has a Sharp Memory LCD and an nRF52840, is open source, and handles calls, texts and notifications through Gadgetbridge.",
+      "title": "Base LCD and buttons",
+      "type": "text",
+      "width": 400,
+      "x": 640,
+      "y": 0
+    },
+    {
+      "height": 588,
+      "id": "plan",
+      "text": "Phase 0, software on a whole phone: GrapheneOS donor, battery baseline, e-ink launcher prototyped on a virtual display.\nPhase 1, e-ink link: custom Metalio firmware that shows frames from USB and returns touches, plus the phone app that streams to it. Phone still intact.\nPhase 2, LCD and buttons on a dev board, with a phone app for calls, texts and widgets.\nPhase 3, screenless: on a second cracked donor, test booting with the panel unplugged and solve PIN entry, then remove the panel and keep the frame.\nPhase 4, enclosure: a 3D-printed case around frame, board and battery with the LCD, buttons and USB-C. Then look at shrinking it with a stacked layout.\nPhase 5, colour screen: any USB-C portable monitor already works with a Pixel 8 or newer through desktop mode, so this needs little custom work.",
+      "title": "Plan: phases",
+      "type": "text",
+      "width": 400,
+      "x": 2560,
+      "y": 852
+    },
+    {
+      "height": 492,
+      "id": "steps",
+      "text": "- [ ] Get a working used Pixel 8a (or 9a).\n- [ ] Install GrapheneOS with its web installer, then turn on developer options and USB debugging.\n- [ ] Use it normally for a day with the screen mostly off, then run the phone check.\n- [ ] Install Shizuku and SideScreen, and check apps open on a virtual display under GrapheneOS.\n- [ ] On a computer, run scrcpy --new-display=684x1216/300 to try minimal launchers (Olauncher, for example) at the reader's exact size.\n- [ ] Order the Metalio EINK4 Plus, then build and flash its stock firmware from source to prove the toolchain before changing anything.",
+      "title": "First steps",
+      "type": "text",
+      "width": 400,
+      "x": 2560,
+      "y": 1704
+    },
+    {
+      "height": 84,
+      "id": "3ea49d8f8fa87a11",
+      "text": "",
+      "title": "Open questions",
+      "type": "text",
+      "width": 400,
+      "x": 2560,
+      "y": 0
+    },
+    {
+      "color": "3",
+      "height": 732,
+      "id": "reply-1",
+      "text": "This is doable with a used Pixel 8a, with one big change: the Metalio is a microcontroller e-reader, not Android, so it has to become a dumb display that the phone draws for. The biggest unknowns are running a Pixel with its panel removed and typing the PIN after a reboot with no screen.\nThe plan, in phases\nFirst steps, starting this week\nWhat the e-ink reader really is\nHow the phone drives it\nWhich phone board to use\nWhat breaks when the screen comes off\nBattery life, and how to measure your own\nThe base LCD and buttons\nOnce the phone is set up, run the phone check (it needs adb on your computer) and send the file back.\nShould the e-ink attach by cable or wirelessly?\nColours: purple notes are options to choose from, orange are risks, cyan are researched facts with sources.\nNot done: I couldn't open the Metalio firmware repo or confirm how a Pixel behaves with no panel, and the battery figures are estimates until the phone check runs.",
+      "title": "Reply 1: a plan for the screenless phone",
+      "type": "text",
+      "width": 400,
+      "x": 1920,
+      "y": 852
+    }
+  ],
+  "notegraph": {
+    "edited": [ "e16afa892c8523dc", "9d00bc1c0be29c3a"],
+    "grid": {
+      "height": 852,
+      "width": 640
+    },
+    "open": [ "reply-1", "e16afa892c8523dc", "9d00bc1c0be29c3a"]
+  }
+}
