@@ -479,6 +479,93 @@
       "id": "risks-p2-a56be55d687ff1f4-p0",
       "toNode": "a56be55d687ff1f4",
       "toSide": "left"
+    },
+    {
+      "fromNode": "keys",
+      "fromSide": "right",
+      "id": "keys-p0-a56be55d687ff1f4-p0",
+      "label": "answers",
+      "toNode": "a56be55d687ff1f4",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "keys",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "keys-p1-risks-p2",
+      "label": "solves",
+      "toNode": "risks",
+      "toParagraph": 1,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "keys",
+      "fromParagraph": 5,
+      "fromSide": "right",
+      "id": "keys-p6-lcd-p0",
+      "label": "same board",
+      "toNode": "lcd",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "xperia",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "xperia-p1-start-p1",
+      "label": "runs",
+      "toNode": "start",
+      "toParagraph": 0,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "xperia",
+      "fromParagraph": 2,
+      "fromSide": "right",
+      "id": "xperia-p3-keys-p0",
+      "label": "tests",
+      "toNode": "keys",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-3",
+      "fromSide": "right",
+      "id": "reply-3-p0-reply-2-p0",
+      "label": "then",
+      "toNode": "reply-2",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-3",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "reply-3-p1-a56be55d687ff1f4-p0",
+      "toNode": "a56be55d687ff1f4",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-3",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "reply-3-p2-keys-p0",
+      "toNode": "keys",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-3",
+      "fromParagraph": 2,
+      "fromSide": "right",
+      "id": "reply-3-p3-xperia-p0",
+      "toNode": "xperia",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-3",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "reply-3-p4-risks-p2",
+      "toNode": "risks",
+      "toParagraph": 1,
+      "toSide": "left"
     }
   ],
   "nodes": [
@@ -530,6 +617,16 @@
       "type": "group",
       "width": 640,
       "x": 2440,
+      "y": 3348
+    },
+    {
+      "height": 1704,
+      "id": "dbf77945bcecdf6c",
+      "label": "Input and backup phone",
+      "notegraphKind": "column",
+      "type": "group",
+      "width": 640,
+      "x": 3720,
       "y": 3348
     },
     {
@@ -623,11 +720,7 @@
       "height": 372,
       "id": "phone-check",
       "inputFile": "./logs/phone-check.log",
-      "sessions": {
-        "2026-12-17T22:41:53Z": {
-          "text": "# Plug the phone in with USB debugging on, then click Run, or: sh ./logs/phone-check.log\n{\n  adb shell getprop ro.product.model\n  adb shell getprop ro.build.version.incremental\n  adb shell dumpsys battery\n  adb shell dumpsys batterystats --charged | grep -iE \"discharge|screen off|time on battery|estimated battery capacity\" | head -n 40\n  exit\n} > \"$0\" 2>&1"
-        }
-      },
+      "sessions": {},
       "title": "Phone check: battery baseline",
       "type": "log",
       "width": 400,
@@ -686,7 +779,6 @@
       "y": 852
     },
     {
-      "color": "4",
       "height": 300,
       "id": "3ef3cba0074fdca4",
       "text": "Pixel 8a is promising but from teardowns the mainboard footprint is about the same as the phone. A primary goal is to make the minimal device as small as posible, smaller than a regular phone.\nThe pixel folding phones may be promising. I want to use RCS texting so it probably has to be graphene, but other brands with good update support might be worth looking into.",
@@ -707,7 +799,6 @@
       "y": 1704
     },
     {
-      "color": "4",
       "height": 204,
       "id": "cbfd22908d319fb5",
       "text": "I have the metalio device and a working backup phone. I want to start with a screen broken device and go from there. Ideally the software for using the metalio as a display can be developed with my backup phone.",
@@ -789,6 +880,39 @@
       "width": 400,
       "x": 1920,
       "y": 3408
+    },
+    {
+      "color": "5",
+      "height": 732,
+      "id": "keys",
+      "text": "A keyboard fixes the hardest screenless problem: after a reboot you can type the PIN blind and press Enter, since Android's lock screen takes a USB keyboard.\nWire it rather than use Bluetooth: Bluetooth may not be up before the first unlock after a reboot.\nReady-made option: BlackBerry Q20 keyboard boards with an RP2040 and an optical trackpad, which show up as a USB keyboard and mouse with no app (Solder Party BB Q20, open firmware i2c_puppet; others sell similar boards on Tindie, and KeebDeck Basic is its successor).\nThe trackpad gives a pointer too, so the same keyboard works with the e-ink or any other screen attached.\nSmaller option: a 3×4 number pad wired to the LCD's microcontroller. Enough for PINs, dialling and T9, but no full typing.\nThe phone has one USB-C port, and the keyboard, LCD and e-ink all want it. Plan one small board in the pager (an RP2040, say) that drives the LCD, reads the keys and looks like one USB device to the phone, plus a hub chip for the e-ink port and charging.\nSources: pimoroni.com and tindie.com (BB Q20 keyboard), github.com/solderparty/i2c_puppet.",
+      "title": "Keypad and keyboard",
+      "type": "text",
+      "width": 400,
+      "x": 3840,
+      "y": 3408
+    },
+    {
+      "color": "5",
+      "height": 372,
+      "id": "xperia",
+      "text": "Good fit for the display work: it shipped with Android 11 and Sony updated it to 13, USB host works, and Shizuku runs through wireless debugging without root.\nLineageOS supports it (currently 23.2, Android 16) if you want a newer Android on it later. Not needed to start.\nFirst test on it: reboot, then type the PIN on a USB keyboard without touching the screen. If that works, a keyboard settles the unlock problem.\nSource: wiki.lineageos.org (pdx214).",
+      "title": "Backup phone: Xperia 5 III",
+      "type": "text",
+      "width": 400,
+      "x": 3840,
+      "y": 4260
+    },
+    {
+      "color": "3",
+      "height": 396,
+      "id": "reply-3",
+      "text": "Adding a keyboard is a good call. It also lets you type the PIN after a reboot with no screen, so it moves up the plan. A BlackBerry-style keyboard board with a trackpad works with Android with no app, and can drive the e-ink too.\nKeypad and keyboard options, and the one-USB-port problem\nThe Xperia 5 III is fine for building the display software\nTry this on the Xperia first: reboot it and enter the PIN on a USB keyboard without touching the screen.",
+      "title": "Reply 3: a keyboard also solves the PIN",
+      "type": "text",
+      "width": 400,
+      "x": 3840,
+      "y": 852
     }
   ],
   "notegraph": {
@@ -797,7 +921,7 @@
       "height": 852,
       "width": 640
     },
-    "open": [ "buy", "3ea49d8f8fa87a11", "reply-2", "eink-link", "metalio", "folds", "a56be55d687ff1f4", "risks", "cbfd22908d319fb5", "eink-q"]
+    "open": [ "reply-3", "buy", "3ea49d8f8fa87a11", "reply-2", "eink-link", "metalio", "folds", "a56be55d687ff1f4", "risks", "cbfd22908d319fb5"]
   },
   "settings": {
     "note_width": 50
