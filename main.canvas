@@ -365,16 +365,6 @@
       "toSide": "left"
     },
     {
-      "fromNode": "buy",
-      "fromParagraph": 3,
-      "fromSide": "right",
-      "id": "buy-p4-risks-p1",
-      "label": "tests",
-      "toNode": "risks",
-      "toParagraph": 0,
-      "toSide": "left"
-    },
-    {
       "fromNode": "start",
       "fromParagraph": 0,
       "fromSide": "right",
@@ -470,6 +460,24 @@
       "fromSide": "right",
       "id": "reply-2-p8-cbfd22908d319fb5-p0",
       "toNode": "cbfd22908d319fb5",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "buy",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "buy-p4-risks-p2",
+      "label": "tests",
+      "toNode": "risks",
+      "toParagraph": 1,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "risks",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "risks-p2-a56be55d687ff1f4-p0",
+      "toNode": "a56be55d687ff1f4",
       "toSide": "left"
     }
   ],
@@ -615,7 +623,11 @@
       "height": 372,
       "id": "phone-check",
       "inputFile": "./logs/phone-check.log",
-      "sessions": {},
+      "sessions": {
+        "2026-12-17T22:41:53Z": {
+          "text": "# Plug the phone in with USB debugging on, then click Run, or: sh ./logs/phone-check.log\n{\n  adb shell getprop ro.product.model\n  adb shell getprop ro.build.version.incremental\n  adb shell dumpsys battery\n  adb shell dumpsys batterystats --charged | grep -iE \"discharge|screen off|time on battery|estimated battery capacity\" | head -n 40\n  exit\n} > \"$0\" 2>&1"
+        }
+      },
       "title": "Phone check: battery baseline",
       "type": "log",
       "width": 400,
@@ -761,21 +773,31 @@
       "color": "3",
       "height": 684,
       "id": "reply-2",
-      "text": "The board isn't what makes the phone big: the battery is. A smaller battery stacked under the board is the way to get well under phone size, and folds don't help with that. You can build the whole Metalio display side on your backup phone now.\nHow to get it smaller\nFolds, RCS and other brands\nWhat to watch for when buying the broken donor\nThe Metalio steps, in order, on the backup phone\nUSB-C first, then Wi-Fi, fits: the Metalio's USB-C already carries data (it shows up as a USB disk), so the phone can drive it as a USB host.\nRepurposing the frame for antennas is fine. Check signal strength before and after cutting, so you know what the change cost.\nWhich phone is the backup, and which Android version? That decides whether Shizuku works on it as is.\nOrange is still risks, and cyan is researched facts with sources.",
+      "text": "The board isn't what makes the phone big: the battery is. A smaller battery stacked under the board is the way to get well under phone size, and folds don't help with that. You can build the whole Metalio display side on your backup phone now.\nHow to get it smaller\nFolds, RCS and other brands\nWhat to watch for when buying the broken donor\nThe Metalio steps, in order, on the backup phone\nUSB-C first, then Wi-Fi, fits: the Metalio's USB-C already carries data (it shows up as a USB disk), so the phone can drive it as a USB host.\nRepurposing the frame for antennas is fine. Check signal strength before and after cutting, so you know what the change cost.\nWhich phone is the backup, and which Android version? That decides whether Shizuku works on it as is. Answer: xperia 5 III\nOrange is still risks, and cyan is researched facts with sources.",
       "title": "Reply 2: battery sets the size, start on the backup phone",
       "type": "text",
       "width": 400,
       "x": 3200,
       "y": 852
+    },
+    {
+      "height": 204,
+      "id": "a56be55d687ff1f4",
+      "text": "## Pager\nThe pager should have a basic keypad or maybe qwerty board. This doesn't have to be usable with the screen but if possible it'd be interesting.",
+      "title": "I/O",
+      "type": "text",
+      "width": 400,
+      "x": 1920,
+      "y": 3408
     }
   ],
   "notegraph": {
-    "edited": [ "72b3300ddc579ae1", "cbfd22908d319fb5", "bfb5176366467b73", "3ef3cba0074fdca4", "e16afa892c8523dc", "9d00bc1c0be29c3a"],
+    "edited": [ "reply-2", "a56be55d687ff1f4", "72b3300ddc579ae1", "cbfd22908d319fb5", "bfb5176366467b73", "3ef3cba0074fdca4", "e16afa892c8523dc", "9d00bc1c0be29c3a"],
     "grid": {
       "height": 852,
       "width": 640
     },
-    "open": [ "reply-2", "3ef3cba0074fdca4", "cbfd22908d319fb5", "72b3300ddc579ae1", "eink-q", "reply-1", "metalio", "eink-link", "steps", "phone-check"]
+    "open": [ "buy", "3ea49d8f8fa87a11", "reply-2", "eink-link", "metalio", "folds", "a56be55d687ff1f4", "risks", "cbfd22908d319fb5", "eink-q"]
   },
   "settings": {
     "note_width": 50
