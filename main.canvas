@@ -649,78 +649,195 @@
       "id": "reply-4-p4-size-p0",
       "toNode": "size",
       "toSide": "left"
+    },
+    {
+      "fromNode": "small",
+      "fromSide": "right",
+      "id": "small-p0-size-q-p2",
+      "label": "answers",
+      "toNode": "size-q",
+      "toParagraph": 1,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "small",
+      "fromParagraph": 6,
+      "fromSide": "right",
+      "id": "small-p7-a56be55d687ff1f4-p0",
+      "label": "has a keyboard",
+      "toNode": "a56be55d687ff1f4",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "rcs-risk",
+      "fromSide": "right",
+      "id": "rcs-risk-p0-3ef3cba0074fdca4-p2",
+      "label": "about RCS",
+      "toNode": "3ef3cba0074fdca4",
+      "toParagraph": 1,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "rcs-risk",
+      "fromParagraph": 2,
+      "fromSide": "right",
+      "id": "rcs-risk-p3-folds-p3",
+      "toNode": "folds",
+      "toParagraph": 2,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "small-q",
+      "fromSide": "right",
+      "id": "small-q-p0-small-p0",
+      "toNode": "small",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "small-q",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "small-q-p1-rcs-risk-p0",
+      "label": "but",
+      "toNode": "rcs-risk",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "small-q",
+      "fromSide": "right",
+      "id": "small-q-p0-3ea49d8f8fa87a11-p0",
+      "toNode": "3ea49d8f8fa87a11",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-5",
+      "fromSide": "right",
+      "id": "reply-5-p0-reply-4-p0",
+      "label": "then",
+      "toNode": "reply-4",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-5",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "reply-5-p1-size-q-p0",
+      "toNode": "size-q",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-5",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "reply-5-p2-small-p0",
+      "toNode": "small",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-5",
+      "fromParagraph": 2,
+      "fromSide": "right",
+      "id": "reply-5-p3-rcs-risk-p0",
+      "toNode": "rcs-risk",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-5",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "reply-5-p4-small-q-p0",
+      "toNode": "small-q",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-5",
+      "fromParagraph": 4,
+      "fromSide": "right",
+      "id": "reply-5-p5-start-p0",
+      "toNode": "start",
+      "toSide": "left"
     }
   ],
   "nodes": [
     {
-      "height": 1704,
+      "height": 1896,
       "id": "d3159f6341f36ea3",
       "label": "Plan",
       "notegraphKind": "column",
       "type": "group",
       "width": 640,
       "x": 2440,
-      "y": 792
+      "y": 888
     },
     {
-      "height": 2556,
+      "height": 2844,
       "id": "b6bb2ed2f6016319",
       "label": "E-ink screen",
       "notegraphKind": "column",
       "type": "group",
       "width": 640,
       "x": 1160,
-      "y": 792
+      "y": 888
     },
     {
-      "height": 3408,
+      "height": 3792,
       "id": "28eb77558c770b8e",
       "label": "Phone board",
       "notegraphKind": "column",
       "type": "group",
       "width": 640,
       "x": -120,
-      "y": 1644
+      "y": 1836
     },
     {
-      "height": 1704,
+      "height": 1896,
       "id": "b4b365a8ddfb50b8",
       "label": "Board and size",
       "notegraphKind": "column",
       "type": "group",
       "width": 640,
       "x": 1160,
-      "y": 4200
+      "y": 4680
     },
     {
-      "height": 1704,
+      "height": 1896,
       "id": "b758c9691c1fad1f",
       "label": "Next steps",
       "notegraphKind": "column",
       "type": "group",
       "width": 640,
       "x": 2440,
-      "y": 3348
+      "y": 3732
     },
     {
-      "height": 1704,
+      "height": 1896,
       "id": "dbf77945bcecdf6c",
       "label": "Input and backup phone",
       "notegraphKind": "column",
       "type": "group",
       "width": 640,
       "x": 3720,
-      "y": 3348
+      "y": 3732
     },
     {
-      "height": 1704,
+      "height": 1896,
       "id": "6472af841f8e2ef0",
       "label": "Size, corrected",
       "notegraphKind": "column",
       "type": "group",
       "width": 640,
       "x": 4360,
-      "y": 792
+      "y": 888
+    },
+    {
+      "height": 2844,
+      "id": "834f371246f0506a",
+      "label": "Going smaller",
+      "notegraphKind": "column",
+      "type": "group",
+      "width": 640,
+      "x": 5640,
+      "y": 888
     },
     {
       "height": 660,
@@ -731,7 +848,7 @@
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": 852
+      "y": 948
     },
     {
       "height": 684,
@@ -741,7 +858,7 @@
       "type": "text",
       "width": 400,
       "x": 640,
-      "y": 852
+      "y": 948
     },
     {
       "color": "5",
@@ -752,7 +869,7 @@
       "type": "text",
       "width": 400,
       "x": 1280,
-      "y": 852
+      "y": 948
     },
     {
       "height": 540,
@@ -762,7 +879,7 @@
       "type": "text",
       "width": 400,
       "x": 1280,
-      "y": 1704
+      "y": 1896
     },
     {
       "color": "6",
@@ -773,7 +890,7 @@
       "type": "text",
       "width": 400,
       "x": 1280,
-      "y": 2556
+      "y": 2844
     },
     {
       "color": "6",
@@ -784,7 +901,7 @@
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": 1704
+      "y": 1896
     },
     {
       "color": "2",
@@ -795,7 +912,7 @@
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": 2556
+      "y": 2844
     },
     {
       "height": 468,
@@ -805,7 +922,7 @@
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": 3408
+      "y": 3792
     },
     {
       "defaults": "# Plug the phone in with USB debugging on, then click Run, or: sh ./logs/phone-check.log\n{\n  adb shell getprop ro.product.model\n  adb shell getprop ro.build.version.incremental\n  adb shell dumpsys battery\n  adb shell dumpsys batterystats --charged | grep -iE \"discharge|screen off|time on battery|estimated battery capacity\" | head -n 40\n  exit\n} > \"$0\" 2>&1",
@@ -818,7 +935,7 @@
       "type": "log",
       "width": 400,
       "x": 0,
-      "y": 4260
+      "y": 4740
     },
     {
       "height": 468,
@@ -838,7 +955,7 @@
       "type": "text",
       "width": 400,
       "x": 2560,
-      "y": 852
+      "y": 948
     },
     {
       "height": 492,
@@ -848,7 +965,7 @@
       "type": "text",
       "width": 400,
       "x": 2560,
-      "y": 1704
+      "y": 1896
     },
     {
       "height": 84,
@@ -869,7 +986,7 @@
       "type": "text",
       "width": 400,
       "x": 1920,
-      "y": 852
+      "y": 948
     },
     {
       "height": 300,
@@ -879,7 +996,7 @@
       "type": "text",
       "width": 400,
       "x": 640,
-      "y": 1704
+      "y": 1896
     },
     {
       "height": 180,
@@ -889,7 +1006,7 @@
       "type": "text",
       "width": 400,
       "x": 1920,
-      "y": 1704
+      "y": 1896
     },
     {
       "height": 204,
@@ -899,7 +1016,7 @@
       "type": "text",
       "width": 400,
       "x": 1920,
-      "y": 2556
+      "y": 2844
     },
     {
       "height": 252,
@@ -909,7 +1026,7 @@
       "type": "text",
       "width": 400,
       "x": 640,
-      "y": 2556
+      "y": 2844
     },
     {
       "height": 564,
@@ -919,7 +1036,7 @@
       "type": "text",
       "width": 400,
       "x": 1280,
-      "y": 4260
+      "y": 4740
     },
     {
       "color": "5",
@@ -930,7 +1047,7 @@
       "type": "text",
       "width": 400,
       "x": 1280,
-      "y": 5112
+      "y": 5688
     },
     {
       "color": "2",
@@ -941,7 +1058,7 @@
       "type": "text",
       "width": 400,
       "x": 2560,
-      "y": 3408
+      "y": 3792
     },
     {
       "height": 492,
@@ -951,7 +1068,7 @@
       "type": "text",
       "width": 400,
       "x": 2560,
-      "y": 4260
+      "y": 4740
     },
     {
       "color": "3",
@@ -962,7 +1079,7 @@
       "type": "text",
       "width": 400,
       "x": 3200,
-      "y": 852
+      "y": 948
     },
     {
       "height": 204,
@@ -972,7 +1089,7 @@
       "type": "text",
       "width": 400,
       "x": 1920,
-      "y": 3408
+      "y": 3792
     },
     {
       "color": "5",
@@ -983,7 +1100,7 @@
       "type": "text",
       "width": 400,
       "x": 3840,
-      "y": 3408
+      "y": 3792
     },
     {
       "color": "5",
@@ -994,7 +1111,7 @@
       "type": "text",
       "width": 400,
       "x": 3840,
-      "y": 4260
+      "y": 4740
     },
     {
       "color": "3",
@@ -1005,7 +1122,7 @@
       "type": "text",
       "width": 400,
       "x": 3840,
-      "y": 852
+      "y": 948
     },
     {
       "color": "2",
@@ -1016,7 +1133,7 @@
       "type": "text",
       "width": 400,
       "x": 4480,
-      "y": 852
+      "y": 948
     },
     {
       "color": "6",
@@ -1027,7 +1144,7 @@
       "type": "text",
       "width": 400,
       "x": 4480,
-      "y": 1704
+      "y": 1896
     },
     {
       "color": "3",
@@ -1038,16 +1155,60 @@
       "type": "text",
       "width": 400,
       "x": 5120,
-      "y": 852
+      "y": 948
+    },
+    {
+      "color": "5",
+      "height": 828,
+      "id": "small",
+      "text": "| phone | size (mm) | battery | chip | software |\n|---|---|---|---|---|\n| Unihertz Jelly Star | 95 × 50 × 19 | 2000 mAh | Helio G99 | Android 13, no more updates; LineageOS GSI runs |\n| Zinwa Q25 (rebuilt BlackBerry Classic) | 131 × 72 × 10 | 3000 mAh | Helio G99 | Android 14 with security patches; official LineageOS 23.2 |\n| Pixel 8a, for comparison | 152 × 73 × 9 | 4492 mAh | Tensor G3 | GrapheneOS to 2031 |\nJelly Star is the one that actually gets small: the whole phone is smaller than the Metalio, so its board must be too. Weak points: no more Android updates, and one owner in 2026 found their unit wouldn't unlock the bootloader.\nZinwa Q25 has a real keyboard built in and the best software support of the small options, and the DIY kit upcycles an old BlackBerry Classic. But it's barely shorter than a Pixel; its board size isn't published.\nTiny Qin keypad phones (F21 Pro, F22 Pro) can be unlocked and run community builds, but have old Android and slow chips. I'd skip them.\nSources: notebookcheck.net (Jelly Star), forum.level1techs.com (Jelly Star LineageOS thread), en.wikipedia.org (Zinwa Q25), wiki.lineageos.org (Q25), kaveet.github.io (Qin F21 Pro).",
+      "title": "Small donor phones",
+      "type": "text",
+      "width": 400,
+      "x": 5760,
+      "y": 948
+    },
+    {
+      "color": "2",
+      "height": 396,
+      "id": "rcs-risk",
+      "text": "Google Messages silently drops RCS on phones that fail Google's Play Integrity check, which rooted phones and custom ROMs usually do. This has been the case since 2024, with no announced change.\nSo on a small phone, LineageOS likely costs you RCS. Keeping the stock software keeps RCS, but means few or no updates.\nGrapheneOS is the exception people report RCS working on, which is the Pixel's real advantage here.\nSource: androidauthority.com (Google Messages RCS on custom ROMs, Aug 2025).",
+      "title": "Risk: RCS on custom software",
+      "type": "text",
+      "width": 400,
+      "x": 5760,
+      "y": 1896
+    },
+    {
+      "color": "6",
+      "height": 324,
+      "id": "small-q",
+      "text": "Jelly Star on stock Android: smallest, RCS works, but stuck on Android 13 with no updates. Fine for a prototype, risky as a daily phone.\nZinwa Q25 on stock Android: keyboard built in, RCS works, security patches for now, and LineageOS available later if you're willing to lose RCS.\nPixel after all: phone-length but thin, GrapheneOS and RCS for years.",
+      "title": "Small phone: RCS or updates?",
+      "type": "text",
+      "width": 400,
+      "x": 5760,
+      "y": 2844
+    },
+    {
+      "color": "3",
+      "height": 348,
+      "id": "reply-5",
+      "text": "The Unihertz Jelly Star is the only real option that gets much smaller: the whole phone is 95 × 50 mm. The catch with any small phone is software: custom ROMs usually lose RCS, and the stock software gets few or no updates.\nThe small phones compared\nWhy custom software costs RCS\nWhich do you want to give up on a small phone: RCS, or updates?\nEither way, the display and keyboard work continues on the Xperia unchanged.",
+      "title": "Reply 5: small phones cost RCS or updates",
+      "type": "text",
+      "width": 400,
+      "x": 6400,
+      "y": 948
     }
   ],
   "notegraph": {
     "edited": [ "reply-2", "a56be55d687ff1f4", "72b3300ddc579ae1", "cbfd22908d319fb5", "bfb5176366467b73", "3ef3cba0074fdca4", "e16afa892c8523dc", "9d00bc1c0be29c3a"],
     "grid": {
-      "height": 852,
+      "height": 948,
       "width": 640
     },
-    "open": [ "reply-4", "reply-3", "buy", "3ea49d8f8fa87a11", "reply-2", "eink-link", "metalio", "folds", "a56be55d687ff1f4", "risks"]
+    "open": [ "reply-5", "reply-4", "reply-3", "buy", "3ea49d8f8fa87a11", "reply-2", "eink-link", "metalio", "folds", "a56be55d687ff1f4"]
   },
   "settings": {
     "note_width": 50
