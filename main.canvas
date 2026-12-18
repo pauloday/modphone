@@ -756,6 +756,21 @@
       "id": "reply-5-p5-start-p0",
       "toNode": "start",
       "toSide": "left"
+    },
+    {
+      "fromNode": "size-fix",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "size-fix-p2-fa40d4b3894ee731-p0",
+      "toNode": "fa40d4b3894ee731",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "small-q",
+      "fromSide": "right",
+      "id": "small-q-p0-6008b180b9f36c5d-p0",
+      "toNode": "6008b180b9f36c5d",
+      "toSide": "left"
     }
   ],
   "nodes": [
@@ -925,9 +940,9 @@
       "y": 3792
     },
     {
-      "defaults": "# Plug the phone in with USB debugging on, then click Run, or: sh ./logs/phone-check.log\n{\n  adb shell getprop ro.product.model\n  adb shell getprop ro.build.version.incremental\n  adb shell dumpsys battery\n  adb shell dumpsys batterystats --charged | grep -iE \"discharge|screen off|time on battery|estimated battery capacity\" | head -n 40\n  exit\n} > \"$0\" 2>&1",
+      "defaults": "{\n  adb shell getprop ro.product.model\n  adb shell getprop ro.build.version.incremental\n  adb shell dumpsys battery\n  adb shell dumpsys batterystats --charged | grep -iE \"discharge|screen off|time on battery|estimated battery capacity\" | head -n 40\n  exit\n} > \"$0\" 2>&1",
       "executable": true,
-      "height": 372,
+      "height": 324,
       "id": "phone-check",
       "inputFile": "./logs/phone-check.log",
       "sessions": {},
@@ -1200,17 +1215,54 @@
       "width": 400,
       "x": 6400,
       "y": 948
+    },
+    {
+      "height": 108,
+      "id": "fa40d4b3894ee731",
+      "text": "the folds have a ",
+      "title": "fold footprint",
+      "type": "text",
+      "width": 400,
+      "x": 1280,
+      "y": 3792
+    },
+    {
+      "height": 300,
+      "id": "6008b180b9f36c5d",
+      "text": "Since the UI is mostly custom for this project, I think it might make sense to use a stock ROM with a custom launcher. This would open up the possibilities significantly for folding phones.\nSomething like a moto razr would probably work, this guy did something that could be used as inspiration: https://www.youtube.com/watch?v=qy_9w_c2ub0&t=2028s&pp=ygUJI2RpeXBob25l.",
+      "title": "Stock OS with custom launcher",
+      "type": "text",
+      "width": 400,
+      "x": 0,
+      "y": 5688
+    },
+    {
+      "defaults": "#!/bin/bash\ngit add main.canvas\ngit commit main.canvas -m 'commit from notegraph'\ngit push",
+      "executable": true,
+      "height": 204,
+      "id": "a304524064b1e1ee",
+      "inputFile": "./save-push.sh",
+      "sessions": {
+        "2026-12-18T02:49:11Z": {
+          "text": "#!/bin/bash\ngit add main.canvas\ngit commit main.canvas -m 'commit from notegraph'\ngit push"
+        }
+      },
+      "title": "git push",
+      "type": "log",
+      "width": 400,
+      "x": 3840,
+      "y": 0
     }
   ],
   "notegraph": {
-    "edited": [ "reply-2", "a56be55d687ff1f4", "72b3300ddc579ae1", "cbfd22908d319fb5", "bfb5176366467b73", "3ef3cba0074fdca4", "e16afa892c8523dc", "9d00bc1c0be29c3a"],
+    "edited": [ "a304524064b1e1ee", "6008b180b9f36c5d", "fa40d4b3894ee731", "reply-2", "a56be55d687ff1f4", "72b3300ddc579ae1", "cbfd22908d319fb5", "bfb5176366467b73", "3ef3cba0074fdca4", "e16afa892c8523dc"],
     "grid": {
       "height": 948,
       "width": 640
     },
-    "open": [ "reply-5", "reply-4", "reply-3", "buy", "3ea49d8f8fa87a11", "reply-2", "eink-link", "metalio", "folds", "a56be55d687ff1f4"]
+    "open": [ "a304524064b1e1ee", "6008b180b9f36c5d", "small-q", "reply-5", "small", "fa40d4b3894ee731", "size-fix", "reply-4", "reply-3", "buy"]
   },
   "settings": {
-    "note_width": 50
+    "note_width": 40
   }
 }
