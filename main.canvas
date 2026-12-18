@@ -771,6 +771,121 @@
       "id": "small-q-p0-6008b180b9f36c5d-p0",
       "toNode": "6008b180b9f36c5d",
       "toSide": "left"
+    },
+    {
+      "fromNode": "flip",
+      "fromSide": "right",
+      "id": "flip-p0-6008b180b9f36c5d-p0",
+      "label": "answers",
+      "toNode": "6008b180b9f36c5d",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "flip",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "flip-p1-small-q-p0",
+      "label": "settles",
+      "toNode": "small-q",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "flip",
+      "fromParagraph": 2,
+      "fromSide": "right",
+      "id": "flip-p3-fa40d4b3894ee731-p0",
+      "label": "answers",
+      "toNode": "fa40d4b3894ee731",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "flip",
+      "fromParagraph": 4,
+      "fromSide": "right",
+      "id": "flip-p5-lcd-p0",
+      "label": "stands in for",
+      "toNode": "lcd",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "flip",
+      "fromParagraph": 5,
+      "fromSide": "right",
+      "id": "flip-p6-risks-p1",
+      "label": "eases",
+      "toNode": "risks",
+      "toParagraph": 0,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "flip-q",
+      "fromSide": "right",
+      "id": "flip-q-p0-flip-p0",
+      "toNode": "flip",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "flip-risk",
+      "fromSide": "right",
+      "id": "flip-risk-p0-flip-p0",
+      "toNode": "flip",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "flip-q",
+      "fromSide": "right",
+      "id": "flip-q-p0-3ea49d8f8fa87a11-p0",
+      "toNode": "3ea49d8f8fa87a11",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-6",
+      "fromSide": "right",
+      "id": "reply-6-p0-reply-5-p0",
+      "label": "then",
+      "toNode": "reply-5",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-6",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "reply-6-p1-6008b180b9f36c5d-p0",
+      "toNode": "6008b180b9f36c5d",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-6",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "reply-6-p2-flip-p0",
+      "toNode": "flip",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-6",
+      "fromParagraph": 2,
+      "fromSide": "right",
+      "id": "reply-6-p3-flip-q-p0",
+      "toNode": "flip-q",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-6",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "reply-6-p4-flip-risk-p0",
+      "toNode": "flip-risk",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-6",
+      "fromParagraph": 4,
+      "fromSide": "right",
+      "id": "reply-6-p5-6008b180b9f36c5d-p2",
+      "toNode": "6008b180b9f36c5d",
+      "toParagraph": 1,
+      "toSide": "left"
     }
   ],
   "nodes": [
@@ -782,7 +897,7 @@
       "type": "group",
       "width": 640,
       "x": 2440,
-      "y": 888
+      "y": 3732
     },
     {
       "height": 2844,
@@ -792,7 +907,7 @@
       "type": "group",
       "width": 640,
       "x": 1160,
-      "y": 888
+      "y": 3732
     },
     {
       "height": 3792,
@@ -802,7 +917,7 @@
       "type": "group",
       "width": 640,
       "x": -120,
-      "y": 1836
+      "y": 4680
     },
     {
       "height": 1896,
@@ -812,7 +927,7 @@
       "type": "group",
       "width": 640,
       "x": 1160,
-      "y": 4680
+      "y": 7524
     },
     {
       "height": 1896,
@@ -822,7 +937,7 @@
       "type": "group",
       "width": 640,
       "x": 2440,
-      "y": 3732
+      "y": 6576
     },
     {
       "height": 1896,
@@ -832,7 +947,7 @@
       "type": "group",
       "width": 640,
       "x": 3720,
-      "y": 3732
+      "y": 6576
     },
     {
       "height": 1896,
@@ -842,7 +957,7 @@
       "type": "group",
       "width": 640,
       "x": 4360,
-      "y": 888
+      "y": 3732
     },
     {
       "height": 2844,
@@ -852,7 +967,17 @@
       "type": "group",
       "width": 640,
       "x": 5640,
-      "y": 888
+      "y": 3732
+    },
+    {
+      "height": 2844,
+      "id": "66e6b3407ed1760b",
+      "label": "Flip phone module",
+      "notegraphKind": "column",
+      "type": "group",
+      "width": 640,
+      "x": 4360,
+      "y": -60
     },
     {
       "height": 660,
@@ -863,7 +988,7 @@
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": 948
+      "y": 3792
     },
     {
       "height": 684,
@@ -873,7 +998,7 @@
       "type": "text",
       "width": 400,
       "x": 640,
-      "y": 948
+      "y": 3792
     },
     {
       "color": "5",
@@ -884,7 +1009,7 @@
       "type": "text",
       "width": 400,
       "x": 1280,
-      "y": 948
+      "y": 3792
     },
     {
       "height": 540,
@@ -894,7 +1019,7 @@
       "type": "text",
       "width": 400,
       "x": 1280,
-      "y": 1896
+      "y": 4740
     },
     {
       "color": "6",
@@ -905,7 +1030,7 @@
       "type": "text",
       "width": 400,
       "x": 1280,
-      "y": 2844
+      "y": 5688
     },
     {
       "color": "6",
@@ -916,7 +1041,7 @@
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": 1896
+      "y": 4740
     },
     {
       "color": "2",
@@ -927,7 +1052,7 @@
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": 2844
+      "y": 5688
     },
     {
       "height": 468,
@@ -937,7 +1062,7 @@
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": 3792
+      "y": 6636
     },
     {
       "defaults": "{\n  adb shell getprop ro.product.model\n  adb shell getprop ro.build.version.incremental\n  adb shell dumpsys battery\n  adb shell dumpsys batterystats --charged | grep -iE \"discharge|screen off|time on battery|estimated battery capacity\" | head -n 40\n  exit\n} > \"$0\" 2>&1",
@@ -950,7 +1075,7 @@
       "type": "log",
       "width": 400,
       "x": 0,
-      "y": 4740
+      "y": 7584
     },
     {
       "height": 468,
@@ -960,7 +1085,7 @@
       "type": "text",
       "width": 400,
       "x": 640,
-      "y": 0
+      "y": 2844
     },
     {
       "height": 588,
@@ -970,7 +1095,7 @@
       "type": "text",
       "width": 400,
       "x": 2560,
-      "y": 948
+      "y": 3792
     },
     {
       "height": 492,
@@ -980,7 +1105,7 @@
       "type": "text",
       "width": 400,
       "x": 2560,
-      "y": 1896
+      "y": 4740
     },
     {
       "height": 84,
@@ -990,7 +1115,7 @@
       "type": "text",
       "width": 400,
       "x": 2560,
-      "y": 0
+      "y": 2844
     },
     {
       "color": "3",
@@ -1001,7 +1126,7 @@
       "type": "text",
       "width": 400,
       "x": 1920,
-      "y": 948
+      "y": 3792
     },
     {
       "height": 300,
@@ -1011,7 +1136,7 @@
       "type": "text",
       "width": 400,
       "x": 640,
-      "y": 1896
+      "y": 4740
     },
     {
       "height": 180,
@@ -1021,7 +1146,7 @@
       "type": "text",
       "width": 400,
       "x": 1920,
-      "y": 1896
+      "y": 4740
     },
     {
       "height": 204,
@@ -1031,7 +1156,7 @@
       "type": "text",
       "width": 400,
       "x": 1920,
-      "y": 2844
+      "y": 5688
     },
     {
       "height": 252,
@@ -1041,7 +1166,7 @@
       "type": "text",
       "width": 400,
       "x": 640,
-      "y": 2844
+      "y": 5688
     },
     {
       "height": 564,
@@ -1051,7 +1176,7 @@
       "type": "text",
       "width": 400,
       "x": 1280,
-      "y": 4740
+      "y": 7584
     },
     {
       "color": "5",
@@ -1062,7 +1187,7 @@
       "type": "text",
       "width": 400,
       "x": 1280,
-      "y": 5688
+      "y": 8532
     },
     {
       "color": "2",
@@ -1073,7 +1198,7 @@
       "type": "text",
       "width": 400,
       "x": 2560,
-      "y": 3792
+      "y": 6636
     },
     {
       "height": 492,
@@ -1083,7 +1208,7 @@
       "type": "text",
       "width": 400,
       "x": 2560,
-      "y": 4740
+      "y": 7584
     },
     {
       "color": "3",
@@ -1094,7 +1219,7 @@
       "type": "text",
       "width": 400,
       "x": 3200,
-      "y": 948
+      "y": 3792
     },
     {
       "height": 204,
@@ -1104,7 +1229,7 @@
       "type": "text",
       "width": 400,
       "x": 1920,
-      "y": 3792
+      "y": 6636
     },
     {
       "color": "5",
@@ -1115,7 +1240,7 @@
       "type": "text",
       "width": 400,
       "x": 3840,
-      "y": 3792
+      "y": 6636
     },
     {
       "color": "5",
@@ -1126,7 +1251,7 @@
       "type": "text",
       "width": 400,
       "x": 3840,
-      "y": 4740
+      "y": 7584
     },
     {
       "color": "3",
@@ -1137,7 +1262,7 @@
       "type": "text",
       "width": 400,
       "x": 3840,
-      "y": 948
+      "y": 3792
     },
     {
       "color": "2",
@@ -1148,7 +1273,7 @@
       "type": "text",
       "width": 400,
       "x": 4480,
-      "y": 948
+      "y": 3792
     },
     {
       "color": "6",
@@ -1159,7 +1284,7 @@
       "type": "text",
       "width": 400,
       "x": 4480,
-      "y": 1896
+      "y": 4740
     },
     {
       "color": "3",
@@ -1170,7 +1295,7 @@
       "type": "text",
       "width": 400,
       "x": 5120,
-      "y": 948
+      "y": 3792
     },
     {
       "color": "5",
@@ -1181,7 +1306,7 @@
       "type": "text",
       "width": 400,
       "x": 5760,
-      "y": 948
+      "y": 3792
     },
     {
       "color": "2",
@@ -1192,7 +1317,7 @@
       "type": "text",
       "width": 400,
       "x": 5760,
-      "y": 1896
+      "y": 4740
     },
     {
       "color": "6",
@@ -1203,7 +1328,7 @@
       "type": "text",
       "width": 400,
       "x": 5760,
-      "y": 2844
+      "y": 5688
     },
     {
       "color": "3",
@@ -1214,7 +1339,7 @@
       "type": "text",
       "width": 400,
       "x": 6400,
-      "y": 948
+      "y": 3792
     },
     {
       "height": 108,
@@ -1224,7 +1349,7 @@
       "type": "text",
       "width": 400,
       "x": 1280,
-      "y": 3792
+      "y": 6636
     },
     {
       "height": 300,
@@ -1234,7 +1359,7 @@
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": 5688
+      "y": 8532
     },
     {
       "defaults": "#!/bin/bash\ngit add main.canvas\ngit commit main.canvas -m 'commit from notegraph'\ngit push",
@@ -1242,16 +1367,56 @@
       "height": 204,
       "id": "a304524064b1e1ee",
       "inputFile": "./save-push.sh",
-      "sessions": {
-        "2026-12-18T02:49:11Z": {
-          "text": "#!/bin/bash\ngit add main.canvas\ngit commit main.canvas -m 'commit from notegraph'\ngit push"
-        }
-      },
+      "sessions": {},
       "title": "git push",
       "type": "log",
       "width": 400,
       "x": 3840,
+      "y": 2844
+    },
+    {
+      "color": "5",
+      "height": 804,
+      "id": "flip",
+      "text": "Agreed on stock plus a custom launcher. The project's own parts (the launchers, the e-ink link, the keyboard) all run on stock Android through Shizuku, with no unlock. Stock also keeps RCS working, which settles the RCS-or-updates question.\nFlips are the folding phones that get small. Folded, a Galaxy Z Flip 6 is about 85 × 72 × 15 mm and a Razr 2025 about 88 × 74 × 16 mm: the Metalio's width, and over 30 mm shorter.\nBook-style folds like the Pixel Fold are phone-sized when closed, so they don't help. Flips are about half that.\nFlip teardowns generally show the board and a small battery in the top half, the main battery and USB-C in the bottom, with flex cables through the hinge. So the module is the closed phone: keep both halves, remove or ignore the inner screen. I haven't confirmed the exact layout for each model.\nThe cover screen comes with it: a small screen for calls, texts, widgets and PIN entry, so it can be the base screen to start with. It's AMOLED, so it draws more than a memory LCD, but only while lit.\nA cracked inner screen is the most common flip failure, so cheap donors are easy to find. Owners already use them closed on the cover screen alone, which also suggests the phone is fine without its main panel.",
+      "title": "Flip phones on stock software",
+      "type": "text",
+      "width": 400,
+      "x": 4480,
       "y": 0
+    },
+    {
+      "color": "6",
+      "height": 372,
+      "id": "flip-q",
+      "text": "Galaxy Z Flip 6 (my pick): 7 years of Android and security updates from its 2024 launch, so into 2031. The cover screen runs widgets, and full apps through Samsung's Good Lock.\nRazr 2025 or Razr+ 2025: the cover screen runs any app without extra tools, but only three Android updates (to 18) and four years of security patches.\nOlder flips (Z Flip 5, Razr 2023/2024): cheapest, with less time left on updates.\nSources: samsung.com (Z Flip6 update support), androidcentral.com (Razr 2025 updates).",
+      "title": "Which flip?",
+      "type": "text",
+      "width": 400,
+      "x": 4480,
+      "y": 948
+    },
+    {
+      "color": "2",
+      "height": 396,
+      "id": "flip-risk",
+      "text": "Simplest build keeps the hinge and just keeps the phone shut. Removing the hinge to re-join the halves flat means re-routing the flex cables, which is delicate work. Leave that for later.\nUS Samsung phones can't unlock the bootloader, so stock is the only software for the phone's life. When updates end, that's the end.\nWhat the cover screen can run depends on Samsung's and Motorola's software, and it has changed between versions.\nThe antennas are in the frames of both halves, the same as with any phone.",
+      "title": "Risks: flip as the module",
+      "type": "text",
+      "width": 400,
+      "x": 4480,
+      "y": 1896
+    },
+    {
+      "color": "3",
+      "height": 372,
+      "id": "reply-6",
+      "text": "Your stock-plus-launcher idea works, and it makes flips the best route to small: a closed Galaxy Z Flip 6 is about 85 × 72 mm, keeps RCS, and gets updates into 2031. Its cover screen can be the base screen to start with.\nWhy flips, and how the module would work\nWhich flip to get\nWhat could go wrong\nI couldn't open the YouTube video: the fetch service was rate-limited, not the site. A title or summary would let me look into it.",
+      "title": "Reply 6: a closed flip phone is the small module",
+      "type": "text",
+      "width": 400,
+      "x": 7040,
+      "y": 3792
     }
   ],
   "notegraph": {
@@ -1260,7 +1425,7 @@
       "height": 948,
       "width": 640
     },
-    "open": [ "a304524064b1e1ee", "6008b180b9f36c5d", "small-q", "reply-5", "small", "fa40d4b3894ee731", "size-fix", "reply-4", "reply-3", "buy"]
+    "open": [ "reply-6", "a304524064b1e1ee", "6008b180b9f36c5d", "small-q", "reply-5", "small", "fa40d4b3894ee731", "size-fix", "reply-4", "reply-3"]
   },
   "settings": {
     "note_width": 40
