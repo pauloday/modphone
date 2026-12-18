@@ -886,6 +886,61 @@
       "toNode": "6008b180b9f36c5d",
       "toParagraph": 1,
       "toSide": "left"
+    },
+    {
+      "fromNode": "plaza",
+      "fromSide": "right",
+      "id": "plaza-p0-6008b180b9f36c5d-p2",
+      "label": "is the video",
+      "toNode": "6008b180b9f36c5d",
+      "toParagraph": 1,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "plaza",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "plaza-p2-flip-risk-p1",
+      "label": "shows it's doable",
+      "toNode": "flip-risk",
+      "toParagraph": 0,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "plaza",
+      "fromParagraph": 2,
+      "fromSide": "right",
+      "id": "plaza-p3-keys-p3",
+      "label": "same approach",
+      "toNode": "keys",
+      "toParagraph": 2,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "plaza",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "plaza-p4-keys-p6",
+      "label": "same USB problem",
+      "toNode": "keys",
+      "toParagraph": 5,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-7",
+      "fromSide": "right",
+      "id": "reply-7-p0-reply-6-p0",
+      "label": "then",
+      "toNode": "reply-6",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-7",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "reply-7-p2-plaza-p0",
+      "toNode": "plaza",
+      "toSide": "left"
     }
   ],
   "nodes": [
@@ -1417,6 +1472,28 @@
       "width": 400,
       "x": 7040,
       "y": 3792
+    },
+    {
+      "color": "5",
+      "height": 612,
+      "id": "plaza",
+      "text": "Video: \"I built my own Phone... because innovation is sad rn\", Marcin Plaza, September 2025, about 36 minutes.\nHe started from broken Galaxy Z Flips (one write-up names the Z Flip 5), cut the phone into its halves, removed the hinge, and joined them with his own sliding linkage.\nA BlackBerry-style keyboard connects to the phone as a USB keyboard through a small Arduino (Pro Micro), on a custom PCB.\nGetting power from the USB-C port to his own electronics took resistor tuning, so the phone would treat it as a USB device.\nThe case is CNC-machined aluminium, and he shared the CAD and machining files through PCBWay.\nThe write-ups I could read are second-hand and disagree on details like the software, so check the video itself for those.\nSources: blog.andreszenteno.com (I built my own phone), dev.to (Recriando smartphones), tildes.net discussion.",
+      "title": "Reference build: Marcin Plaza's Z Flip phone",
+      "type": "text",
+      "width": 400,
+      "x": 7680,
+      "y": 3792
+    },
+    {
+      "color": "3",
+      "height": 252,
+      "id": "reply-7",
+      "text": "The video backs up the flip plan. He split a broken Z Flip into its halves and removed the hinge, which I'd listed as the risky step, and he wired a BlackBerry keyboard in as a USB keyboard, which is the same approach as the keyboard plan.\nWhat he did, and what applies here",
+      "title": "Reply 7: the video backs the flip plan",
+      "type": "text",
+      "width": 400,
+      "x": 8320,
+      "y": 3792
     }
   ],
   "notegraph": {
@@ -1425,7 +1502,7 @@
       "height": 948,
       "width": 640
     },
-    "open": [ "reply-6", "a304524064b1e1ee", "6008b180b9f36c5d", "small-q", "reply-5", "small", "fa40d4b3894ee731", "size-fix", "reply-4", "reply-3"]
+    "open": [ "reply-7", "reply-6", "a304524064b1e1ee", "6008b180b9f36c5d", "small-q", "reply-5", "small", "fa40d4b3894ee731", "size-fix", "reply-4"]
   },
   "settings": {
     "note_width": 40
