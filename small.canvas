@@ -1,0 +1,326 @@
+{
+  "edges": [
+    {
+      "fromNode": "drop",
+      "fromParagraph": 4,
+      "fromSide": "right",
+      "id": "drop-p5-pick-p1",
+      "label": "keeps RCS for now",
+      "toNode": "pick",
+      "toParagraph": 0,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "drop",
+      "fromParagraph": 2,
+      "fromSide": "right",
+      "id": "drop-p3-ladder-p0",
+      "label": "so",
+      "toNode": "ladder",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "pick",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "pick-p1-ladder-p8",
+      "label": "size",
+      "toNode": "ladder",
+      "toParagraph": 7,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "pick",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "pick-p2-ladder-p7",
+      "label": "size",
+      "toNode": "ladder",
+      "toParagraph": 6,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "pick",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "pick-p4-ladder-p9",
+      "label": "size",
+      "toNode": "ladder",
+      "toParagraph": 8,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "pick",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "pick-p1-risks-p2",
+      "label": "but",
+      "toNode": "risks",
+      "toParagraph": 1,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "keep",
+      "fromSide": "right",
+      "id": "keep-p0-pick-p1",
+      "label": "then",
+      "toNode": "pick",
+      "toParagraph": 0,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "risks",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "risks-p1-steps-p3",
+      "label": "test with",
+      "toNode": "steps",
+      "toParagraph": 2,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "risks",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "risks-p2-steps-p2",
+      "label": "test with",
+      "toNode": "steps",
+      "toParagraph": 1,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "risks",
+      "fromParagraph": 4,
+      "fromSide": "right",
+      "id": "risks-p5-check-p0",
+      "label": "measure with",
+      "toNode": "check",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "steps",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "steps-p4-check-p0",
+      "toNode": "check",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "pick",
+      "fromSide": "right",
+      "id": "pick-p0-fe5fc5844429734b-p0",
+      "toNode": "fe5fc5844429734b",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "keep",
+      "fromSide": "right",
+      "id": "keep-p0-fe5fc5844429734b-p0",
+      "toNode": "fe5fc5844429734b",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "reply-1-p1-ladder-p11",
+      "toNode": "ladder",
+      "toParagraph": 10,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "reply-1-p2-drop-p0",
+      "toNode": "drop",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 2,
+      "fromSide": "right",
+      "id": "reply-1-p3-ladder-p0",
+      "toNode": "ladder",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "reply-1-p4-pick-p0",
+      "toNode": "pick",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 4,
+      "fromSide": "right",
+      "id": "reply-1-p5-keep-p0",
+      "toNode": "keep",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 5,
+      "fromSide": "right",
+      "id": "reply-1-p6-risks-p0",
+      "toNode": "risks",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 6,
+      "fromSide": "right",
+      "id": "reply-1-p7-steps-p0",
+      "toNode": "steps",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 7,
+      "fromSide": "right",
+      "id": "reply-1-p8-check-p0",
+      "toNode": "check",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-1",
+      "fromParagraph": 8,
+      "fromSide": "right",
+      "id": "reply-1-p9-risks-p1",
+      "toNode": "risks",
+      "toParagraph": 0,
+      "toSide": "left"
+    }
+  ],
+  "nodes": [
+    {
+      "height": 2844,
+      "id": "f81d4ad2e9137dd6",
+      "label": "How small",
+      "notegraphKind": "column",
+      "type": "group",
+      "width": 640,
+      "x": 1800,
+      "y": -60
+    },
+    {
+      "height": 2844,
+      "id": "1dbc9d302cb1c3f7",
+      "label": "Trying it",
+      "notegraphKind": "column",
+      "type": "group",
+      "width": 640,
+      "x": 520,
+      "y": 888
+    },
+    {
+      "color": "5",
+      "height": 612,
+      "id": "drop",
+      "text": "RCS was the only thing tying a small phone to its stock software. Without it, any phone whose bootloader unlocks can run LineageOS or a generic LineageOS image (a GSI), and you lose nothing you need.\nTexts still work as SMS and MMS in any messaging app. Group chats fall back to MMS, and chats with iPhones lose typing indicators, read receipts and full-quality photos.\nIt also removes the last reason to stay on a Pixel or GrapheneOS, so a Pixel's board no longer sets the smallest size.\nIt doesn't rule out the flip: a closed Z Flip 6 on stock software is still an option, just no longer the only small one.\nBonus: the Jelly Star's stock software got Android 16 in August 2026, with the July 2026 security patch. So on stock it may keep RCS for now, which corrects the earlier note that it was stuck on Android 13.\nSource: unihertz.com (Jelly Star upgrades to Android 16, 31 Aug 2026).",
+      "title": "What dropping RCS opens up",
+      "type": "text",
+      "width": 400,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "color": "5",
+      "height": 828,
+      "id": "ladder",
+      "text": "| option | size (mm) | battery | chip | software without RCS |\n|---|---|---|---|---|\n| Pixel 8a, screen removed | about 150 × 71 × 6 (my guess) | 4492 mAh | Tensor G3 | GrapheneOS to 2031 |\n| Zinwa Q25 | 131 × 72 × 10 | 3000 mAh | Helio G99 | official LineageOS |\n| Galaxy Z Flip 6, closed | 85 × 72 × 15 | 4000 mAh | Snapdragon 8 Gen 3 | stock only, updates to 2031 |\n| Palm Phone | 97 × 51 × 7.4 | 800 mAh | Snapdragon 435 | Android 8.1, no custom software found |\n| Unihertz Jelly 2 | 95 × 49 × 16.5 | 2000 mAh | Helio P60 | unlocks; LineageOS GSI runs |\n| Unihertz Jelly Star | 95 × 50 × 19 | 2000 mAh | Helio G99 | stock Android 16; LineageOS GSI if it unlocks |\n| Quectel SC200R LTE module (not a phone) | 40.5 × 40.5 × 2.8 | none | Qualcomm quad-core A53 | Quectel's Android build |\n| Metalio, for reference | 122 × 71 × 7.8 | 2000 mAh | ESP32-S31 | n/a |\nA Jelly is under half the area of the Metalio's back (95 × 50 against 122 × 71), so the whole phone could sit on the back of the reader with room left for the keyboard board.\nSources: cnx-software.com (Jelly 2), notebookcheck.net (Jelly Star), en.wikipedia.org (Palm), quectel.com (SC200R).",
+      "title": "Every option by size",
+      "type": "text",
+      "width": 400,
+      "x": 1920,
+      "y": 0
+    },
+    {
+      "color": "6",
+      "height": 468,
+      "id": "pick",
+      "text": "Unihertz Jelly Star (my pick): newest chip, stock Android 16 now and a LineageOS GSI for later. Try unlocking the bootloader the day it arrives, since some units won't unlock.\nUnihertz Jelly 2: same size, older and slower, but its bootloader is known to unlock and LineageOS, ArrowOS and other GSIs run on it. The safe fallback.\nPalm Phone: the thinnest at 7.4 mm, but an 800 mAh battery, a 2017 chip and no custom software I could find. Skip.\nYour own board around an Android LTE module: a 40 mm square is the real floor, but it's new hardware, an old Android and a whole phone design, which is the opposite of upcycling. Only worth it as its own project.",
+      "title": "Which small phone?",
+      "type": "text",
+      "width": 400,
+      "x": 1920,
+      "y": 948
+    },
+    {
+      "color": "6",
+      "height": 348,
+      "id": "keep",
+      "text": "Keep it: the 3\" touchscreen becomes the base screen for calls, texts and the PIN, and nothing gets cut. The module is the phone in a case, about 95 × 50 × 19 mm.\nRemove it: saves a few millimetres (my guess: down to about 15 mm thick) and the screen's power, but brings back the screenless problems, PIN entry and booting with no panel, and you'd add the memory LCD instead.\nMy suggestion: keep it to start. At this size the screen isn't what makes the module big.",
+      "title": "Keep the Jelly's screen?",
+      "type": "text",
+      "width": 400,
+      "x": 1920,
+      "y": 1896
+    },
+    {
+      "color": "2",
+      "height": 612,
+      "id": "risks",
+      "text": "Calls: generic LineageOS images often fail to register VoLTE, especially on MediaTek phones. Most networks have shut down 3G, so no VoLTE can mean no calls at all. Test calls on your carrier, and stay on stock if they fail.\nBootloader lottery: one Jelly Star owner couldn't unlock theirs at all, and Unihertz couldn't help. Buy where you can return it.\nMobile data on GSIs: owners report locked APN settings, and networking that needs a command to switch on. Fixable, but expect fiddling.\nBuild quality: owners report dead USB ports and swollen batteries on Jellies. Check a used one's battery isn't bulging.\nBattery: 2000 mAh is under half a Pixel's. With the screen mostly off it should still last a day or two, but GPS drains it fast. That's a guess until the battery check runs.\nSources: forum.level1techs.com (Jelly Star LineageOS), knowleaks.netlify.app (Jelly 2 GSIs), wiki.lineageos.org (IMS quirks), fireborn.mataroa.blog (Jelly Star, Nov 2025).",
+      "title": "Risks: tiny phones on custom software",
+      "type": "text",
+      "width": 400,
+      "x": 640,
+      "y": 948
+    },
+    {
+      "height": 396,
+      "id": "steps",
+      "text": "- [ ] Buy a used Jelly Star (or Jelly 2) from somewhere that takes returns.\n- [ ] Day one: turn on OEM unlocking and try fastboot flashing unlock. Send it back if it won't unlock.\n- [ ] Still on stock: put your SIM in, make and take a call, and check VoLTE shows as on.\n- [ ] Use it for a normal day with the screen mostly off, then run the battery check.\n- [ ] Install Shizuku and try the e-ink link from the Xperia work on it.\n- [ ] Only then try a LineageOS GSI, and repeat the call test before trusting it.",
+      "title": "First steps: small module",
+      "type": "text",
+      "width": 400,
+      "x": 640,
+      "y": 1896
+    },
+    {
+      "defaults": "# Plug the phone in with USB debugging on, then click Run, or: sh ./logs/small-phone-check.log\n{\n  adb shell getprop ro.product.model\n  adb shell getprop ro.build.version.release\n  adb shell dumpsys battery\n  adb shell dumpsys batterystats --charged | grep -iE \"discharge|screen off|time on battery|estimated battery capacity\" | head -n 40\n  exit\n} > \"$0\" 2>&1",
+      "executable": true,
+      "height": 372,
+      "id": "check",
+      "inputFile": "./logs/small-phone-check.log",
+      "sessions": {},
+      "title": "Battery check: small phone",
+      "type": "log",
+      "width": 400,
+      "x": 640,
+      "y": 2844
+    },
+    {
+      "height": 84,
+      "id": "fe5fc5844429734b",
+      "text": "",
+      "title": "Open questions",
+      "type": "text",
+      "width": 400,
+      "x": 0,
+      "y": 948
+    },
+    {
+      "color": "3",
+      "height": 540,
+      "id": "reply-1",
+      "text": "Without RCS the module can get down to about 95 × 50 mm, the size of a Unihertz Jelly phone and under half the Metalio's back. Going smaller than that means designing your own board, which stops being upcycling.\nWhat dropping RCS changes\nEvery option by size\nWhich small phone to get\nKeep or remove its screen?\nWhat could go wrong, mainly calls\nFirst steps\nRun the battery check once the phone is set up.\nWhich country and carrier are you on? Whether calls work on custom software depends on it.\nColours: cyan are facts with sources, purple options, orange risks.\nThis is a new canvas; main.canvas is unchanged.",
+      "title": "Reply 1: about 95 × 50 mm without RCS",
+      "type": "text",
+      "width": 400,
+      "x": 640,
+      "y": 0
+    }
+  ],
+  "notegraph": {
+    "edited": [],
+    "grid": {
+      "height": 948,
+      "width": 640
+    },
+    "open": [ "reply-1"]
+  }
+}
