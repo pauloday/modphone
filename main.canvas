@@ -96,40 +96,20 @@
       "toSide": "left"
     },
     {
-      "fromNode": "metalio",
-      "fromParagraph": 0,
+      "fromNode": "screens",
       "fromSide": "right",
-      "id": "metalio-p1-dump-p5",
-      "label": "but",
-      "toNode": "dump",
-      "toParagraph": 4,
+      "id": "screens-p0-goals-p9",
+      "label": "for",
+      "toNode": "goals",
+      "toParagraph": 8,
       "toSide": "left"
     },
     {
-      "fromNode": "metalio",
-      "fromParagraph": 0,
+      "fromNode": "screens",
+      "fromParagraph": 6,
       "fromSide": "right",
-      "id": "metalio-p1-eink-p0",
-      "label": "how",
-      "toNode": "eink",
-      "toSide": "left"
-    },
-    {
-      "fromNode": "eink",
-      "fromParagraph": 3,
-      "fromSide": "right",
-      "id": "eink-p4-attach-p0",
-      "label": "as you asked",
-      "toNode": "attach",
-      "toSide": "left"
-    },
-    {
-      "fromNode": "eink",
-      "fromParagraph": 4,
-      "fromSide": "right",
-      "id": "eink-p5-at-p0",
-      "label": "backup phone",
-      "toNode": "at",
+      "id": "screens-p7-q-screen-p0",
+      "toNode": "q-screen",
       "toSide": "left"
     },
     {
@@ -142,30 +122,63 @@
     },
     {
       "fromNode": "keys",
-      "fromParagraph": 0,
+      "fromParagraph": 3,
       "fromSide": "right",
-      "id": "keys-p1-risks-p2",
+      "id": "keys-p4-risks-p2",
       "label": "types the PIN",
       "toNode": "risks",
       "toParagraph": 1,
       "toSide": "left"
     },
     {
-      "fromNode": "keys",
+      "fromNode": "face",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "face-p2-keys-p2",
+      "label": "needs",
+      "toNode": "keys",
+      "toParagraph": 1,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "face",
       "fromParagraph": 2,
       "fromSide": "right",
-      "id": "keys-p3-goals-p9",
-      "label": "for",
-      "toNode": "goals",
-      "toParagraph": 8,
+      "id": "face-p3-layout-p0",
+      "label": "competes with",
+      "toNode": "layout",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "face",
+      "fromParagraph": 2,
+      "fromSide": "right",
+      "id": "face-p3-screens-p6",
+      "toNode": "screens",
+      "toParagraph": 5,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "q-screen",
+      "fromSide": "right",
+      "id": "q-screen-p0-face-p0",
+      "toNode": "face",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "metalio",
+      "fromSide": "right",
+      "id": "metalio-p0-attach-p0",
+      "label": "on hold",
+      "toNode": "attach",
       "toSide": "left"
     },
     {
       "fromNode": "plan",
       "fromParagraph": 0,
       "fromSide": "right",
-      "id": "plan-p1-eink-p0",
-      "toNode": "eink",
+      "id": "plan-p1-face-p0",
+      "toNode": "face",
       "toSide": "left"
     },
     {
@@ -195,10 +208,10 @@
     },
     {
       "fromNode": "plan",
-      "fromParagraph": 4,
+      "fromParagraph": 6,
       "fromSide": "right",
-      "id": "plan-p5-keys-p0",
-      "toNode": "keys",
+      "id": "plan-p7-metalio-p0",
+      "toNode": "metalio",
       "toSide": "left"
     },
     {
@@ -214,8 +227,8 @@
       "fromNode": "steps",
       "fromParagraph": 0,
       "fromSide": "right",
-      "id": "steps-p1-metalio-p0",
-      "toNode": "metalio",
+      "id": "steps-p1-q-screen-p0",
+      "toNode": "q-screen",
       "toSide": "left"
     },
     {
@@ -235,133 +248,126 @@
       "toSide": "left"
     },
     {
-      "fromNode": "q-keys",
+      "fromNode": "q-screen",
       "fromSide": "right",
-      "id": "q-keys-p0-keys-p0",
-      "toNode": "keys",
+      "id": "q-screen-p0-4016049bf82c1f22-p0",
+      "toNode": "4016049bf82c1f22",
       "toSide": "left"
     },
     {
       "fromNode": "q-batt",
       "fromSide": "right",
-      "id": "q-batt-p0-51ef4d57ae9072a6-p0",
-      "toNode": "51ef4d57ae9072a6",
+      "id": "q-batt-p0-4016049bf82c1f22-p0",
+      "toNode": "4016049bf82c1f22",
       "toSide": "left"
     },
     {
-      "fromNode": "q-keys",
+      "fromNode": "reply-9",
       "fromSide": "right",
-      "id": "q-keys-p0-51ef4d57ae9072a6-p0",
-      "toNode": "51ef4d57ae9072a6",
-      "toSide": "left"
-    },
-    {
-      "fromNode": "reply-8",
-      "fromSide": "right",
-      "id": "reply-8-p0-goals-p0",
+      "id": "reply-9-p0-goals-p0",
       "label": "answers",
       "toNode": "goals",
       "toSide": "left"
     },
     {
-      "fromNode": "reply-8",
+      "fromNode": "reply-9",
       "fromParagraph": 1,
       "fromSide": "right",
-      "id": "reply-8-p2-p9-p0",
-      "toNode": "p9",
+      "id": "reply-9-p2-screens-p0",
+      "toNode": "screens",
       "toSide": "left"
     },
     {
-      "fromNode": "reply-8",
+      "fromNode": "reply-9",
       "fromParagraph": 2,
       "fromSide": "right",
-      "id": "reply-8-p3-layout-p0",
-      "toNode": "layout",
+      "id": "reply-9-p3-face-p0",
+      "toNode": "face",
       "toSide": "left"
     },
     {
-      "fromNode": "reply-8",
+      "fromNode": "reply-9",
       "fromParagraph": 3,
       "fromSide": "right",
-      "id": "reply-8-p4-risks-p0",
-      "toNode": "risks",
+      "id": "reply-9-p4-keys-p0",
+      "toNode": "keys",
       "toSide": "left"
     },
     {
-      "fromNode": "reply-8",
+      "fromNode": "reply-9",
       "fromParagraph": 4,
       "fromSide": "right",
-      "id": "reply-8-p5-plan-p0",
-      "toNode": "plan",
+      "id": "reply-9-p5-q-screen-p0",
+      "toNode": "q-screen",
       "toSide": "left"
     },
     {
-      "fromNode": "reply-8",
+      "fromNode": "reply-9",
       "fromParagraph": 5,
       "fromSide": "right",
-      "id": "reply-8-p6-steps-p0",
-      "toNode": "steps",
-      "toSide": "left"
-    },
-    {
-      "fromNode": "reply-8",
-      "fromParagraph": 6,
-      "fromSide": "right",
-      "id": "reply-8-p7-q-batt-p0",
+      "id": "reply-9-p6-q-batt-p0",
       "toNode": "q-batt",
       "toSide": "left"
     },
     {
-      "fromNode": "reply-8",
-      "fromParagraph": 7,
+      "fromNode": "reply-9",
+      "fromParagraph": 6,
       "fromSide": "right",
-      "id": "reply-8-p8-q-keys-p0",
-      "toNode": "q-keys",
+      "id": "reply-9-p7-plan-p0",
+      "toNode": "plan",
       "toSide": "left"
     },
     {
-      "fromNode": "reply-8",
-      "fromParagraph": 6,
+      "fromNode": "reply-9",
+      "fromParagraph": 7,
       "fromSide": "right",
-      "id": "reply-8-p7-51ef4d57ae9072a6-p0",
-      "toNode": "51ef4d57ae9072a6",
+      "id": "reply-9-p8-metalio-p0",
+      "toNode": "metalio",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-9",
+      "fromParagraph": 4,
+      "fromSide": "right",
+      "id": "reply-9-p5-4016049bf82c1f22-p0",
+      "toNode": "4016049bf82c1f22",
       "toSide": "left"
     }
   ],
   "nodes": [
     {
-      "height": 5628,
-      "id": "e16027e79a594b9a",
+      "height": 7812,
+      "id": "1a8dbc3065cf2ff4",
       "label": "Paul's notes",
       "notegraphKind": "column",
       "type": "group",
       "width": 640,
       "x": -120,
-      "y": 2352
+      "y": 3288
     },
     {
-      "height": 4020,
-      "id": "72a37b95271f36c3",
+      "height": 5580,
+      "id": "b727c8840dff9802",
       "label": "Phone module",
       "notegraphKind": "column",
       "type": "group",
       "width": 640,
       "x": 1160,
-      "y": 2352
+      "y": 3288
     },
     {
-      "height": 1608,
-      "id": "8b000238b77e87cb",
-      "label": "E-ink screen",
+      "height": 4464,
+      "id": "d56ced31f68203e0",
+      "label": "Pager screen and keyboard",
       "notegraphKind": "column",
       "type": "group",
       "width": 640,
       "x": 2440,
-      "y": 2352
+      "y": 3288
     },
     {
-      "height": 1608,
-      "id": "259ff0ba1fb579cf",
+      "height": 2232,
+      "id": "fba2e89026bc6089",
       "label": "Plan",
       "notegraphKind": "column",
       "type": "group",
@@ -377,7 +383,7 @@
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": 2412
+      "y": 3348
     },
     {
       "height": 660,
@@ -387,7 +393,7 @@
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": 3216
+      "y": 4464
     },
     {
       "height": 204,
@@ -397,7 +403,7 @@
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": 4020
+      "y": 5580
     },
     {
       "height": 252,
@@ -407,7 +413,7 @@
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": 4824
+      "y": 6696
     },
     {
       "height": 204,
@@ -417,7 +423,7 @@
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": 5628
+      "y": 7812
     },
     {
       "height": 180,
@@ -427,7 +433,7 @@
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": 6432
+      "y": 8928
     },
     {
       "defaults": "#!/bin/bash\ngit add main.canvas\ngit commit main.canvas -m 'commit from notegraph'\ngit push",
@@ -440,18 +446,18 @@
       "type": "log",
       "width": 400,
       "x": 0,
-      "y": 7236
+      "y": 10044
     },
     {
       "color": "5",
       "height": 660,
       "id": "p9",
-      "text": "GrapheneOS supports it until at least August 2031, and RCS works there through sandboxed Google Play.\nThe main board is a rectangle at the top of the phone with the cameras. The USB-C port and SIM tray sit on a separate daughterboard at the bottom, joined by a ribbon cable. Earlier Pixels had a long board wrapped round the battery.\nWhole phone: 152.8 × 72 × 8.5 mm, 4700 mAh battery, Tensor G4. USB-C display output works on Pixel 8 and newer, so the colour screen goal needs no custom work.\nBuy an unlocked model, not a Verizon one: Verizon Pixels can't unlock the bootloader, so they can't run GrapheneOS.\nA cracked screen is fine and fits the upcycle goal, but installing GrapheneOS needs OEM unlocking switched on in Settings, so the touchscreen must still work. Failing that, a USB-C monitor plus a mouse should get you through setup; I haven't confirmed that.\nSources: grapheneos.org FAQ, 9to5google.com and wccftech.com (Pixel 9 Pro teardowns).",
+      "text": "GrapheneOS supports it until at least August 2031, and RCS works there through sandboxed Google Play.\nThe main board is a rectangle at the top of the phone with the cameras. The USB-C port and SIM tray sit on a separate daughterboard at the bottom, joined by a ribbon cable. Earlier Pixels had a long board wrapped round the battery.\nWhole phone: 152.8 × 72 × 8.5 mm, 4700 mAh battery, Tensor G4. USB-C display output works on Pixel 8 and newer, so a full colour monitor needs no custom work later.\nBuy an unlocked model, not a Verizon one: Verizon Pixels can't unlock the bootloader, so they can't run GrapheneOS.\nA cracked screen is fine and fits the upcycle goal, but installing GrapheneOS needs OEM unlocking switched on in Settings, so the touchscreen must still work. Failing that, a USB-C monitor plus a mouse should get you through setup; I haven't confirmed that.\nSources: grapheneos.org FAQ, 9to5google.com and wccftech.com (Pixel 9 Pro teardowns).",
       "title": "Donor: Pixel 9 Pro",
       "type": "text",
       "width": 400,
       "x": 1280,
-      "y": 2412
+      "y": 3348
     },
     {
       "height": 612,
@@ -461,7 +467,7 @@
       "type": "text",
       "width": 400,
       "x": 1280,
-      "y": 3216
+      "y": 4464
     },
     {
       "color": "2",
@@ -472,17 +478,17 @@
       "type": "text",
       "width": 400,
       "x": 1280,
-      "y": 4020
+      "y": 5580
     },
     {
-      "height": 396,
+      "height": 372,
       "id": "power",
-      "text": "With the display off, a phone mostly pays for the modem, Wi-Fi and Bluetooth scanning, and background apps.\nRough guess, not measured: a Pixel idles at about 1% an hour with the screen off, so 3 to 5 days of standby on the full battery. The phone check gives the real number.\nBiggest levers: few background apps, LTE only, Wi-Fi off when away, and the e-ink link idle when not in use.\nPowering the reader from the phone moves power around but doesn't add any. Feed it only while it's in use.",
+      "text": "With the display off, a phone mostly pays for the modem, Wi-Fi and Bluetooth scanning, and background apps.\nRough guess, not measured: a Pixel idles at about 1% an hour with the screen off, so 3 to 5 days of standby on the full battery. The phone check gives the real number.\nBiggest levers: few background apps, LTE only, Wi-Fi off when away.\nAn e-ink pager screen draws power only while it changes, so it barely shows up in the total. Redraw on events, not on a timer.",
       "title": "Battery life",
       "type": "text",
       "width": 400,
       "x": 1280,
-      "y": 4824
+      "y": 6696
     },
     {
       "defaults": "# Plug the phone in with USB debugging on, then click Run, or: sh ./logs/phone-check.log\n{\n  adb shell getprop ro.product.model\n  adb shell getprop ro.build.version.incremental\n  adb shell dumpsys battery\n  adb shell dumpsys batterystats --charged | grep -iE \"discharge|screen off|time on battery|estimated battery capacity\" | head -n 40\n  exit\n} > \"$0\" 2>&1",
@@ -495,43 +501,64 @@
       "type": "log",
       "width": 400,
       "x": 1280,
-      "y": 5628
+      "y": 7812
     },
     {
       "color": "5",
-      "height": 492,
-      "id": "metalio",
-      "text": "Not an Android device: it runs an ESP32-S31 microcontroller, so it can't run apps or a launcher itself. It becomes a plain display that the phone draws for.\nIn its favour: open MIT-licensed firmware (CloudZao/Metalio-E-INK4-Plus on GitHub, ESP-IDF, the open EPDiy panel driver), capacitive touch, high-speed USB that already carries data (it shows up as a USB disk), Wi-Fi and Bluetooth.\nPanel 4.7\" 1216 × 684 with frontlight, 2000 mAh, 122 × 71 × 7.8 mm.\nNo DisplayPort or HDMI input, so the phone's display output can't drive it directly.\nSources: circuitdigest.com (Metalio E-Ink4 Plus on ESP32-S31), comparisontabl.es, blog.the-ebook-reader.com.",
-      "title": "Metalio EINK4 Plus",
+      "height": 996,
+      "id": "screens",
+      "text": "| screen | size (mm) | pixels | colours | refresh |\n|---|---|---|---|---|\n| Waveshare 3.6\" e-Paper (E), E Ink Spectra 6 | 86.6 × 56 | 600 × 400 | 6 | 15 s full, no partial |\n| Waveshare 3.7\" e-Paper (G) | 93 × 53 | 416 × 240 | black, white, red, yellow | 12–20 s, no partial |\n| Waveshare 3.7\" e-Paper, mono | 93.3 × 54.9 | 480 × 280 | black, white, 4 greys | 3 s full, 0.3 s partial |\n| JDI LPM027M128B colour memory LCD (not e-ink) | 61.8 × 40.1 | 400 × 240 | 8 | fast, several times a second |\nSmall colour e-ink today means E Ink Spectra 6 or red/yellow panels: good colour, but every change is a 15 to 20 second full flash. Fine for a widget page that updates every few minutes; too slow for typing a text or scrolling a list. Kaleido 3, the faster colour e-ink in e-readers, starts at 6 inches.\nMono e-ink with partial refresh redraws a line of text in about 0.3 s, so it suits a pager you type on.\nThe colour memory LCD isn't e-ink but looks and behaves like it: reflective, readable in sun, microwatts to hold an image, and fast enough to type on. It's the smallest option and the only one that is both colour and quick. The same kind of screen is in Garmin watches.\nAll of these talk SPI, so a small microcontroller drives them and the phone sends it what to draw.\nSources: waveshare.com (3.6\" e-Paper HAT+ (E), 3.7\" e-Paper HAT+ (G), 3.7\" e-Paper, 4\" e-Paper (E)), lcds-screen.com (JDI LPM027M128B), eink.com (Kaleido 3 sizes).",
+      "title": "Pager screen options",
       "type": "text",
       "width": 400,
       "x": 2560,
-      "y": 2412
+      "y": 3348
     },
     {
       "height": 492,
-      "id": "eink",
-      "text": "The phone creates a virtual display at the panel's size, runs an e-ink launcher on it, and sends each changed region to the reader. A full black-and-white frame is about 100 KB.\nLetting other apps open on that display needs shell-level permission, which Shizuku gives without root. The SideScreen app and scrcpy's --new-display already work this way.\nNew reader firmware receives the regions, picks the refresh mode (fast partial or full clear), and sends touches back for the phone to inject.\nUSB-C first: fastest, and it can carry power. Wi-Fi second, using the same frame format. Bluetooth LE is too slow for whole frames.\nIt all runs on the Xperia 5 III too, so it can be built before the Pixel arrives.",
-      "title": "How the phone drives the e-ink",
-      "type": "text",
-      "width": 400,
-      "x": 2560,
-      "y": 3216
-    },
-    {
-      "height": 636,
       "id": "keys",
-      "text": "QWERTY: BlackBerry Q20 keyboard boards with an RP2040 and an optical trackpad show up as a USB keyboard and mouse with no app (Solder Party BB Q20; similar boards on Tindie; KeebDeck Basic is its successor). The trackpad makes it work with the e-ink too.\nNumber pad: a 3×4 keypad is smaller and enough for PINs, dialling and T9.\nBase screen: a Sharp Memory LCD (for example 2.7\" 400×240) is readable in sun and holds an image on microwatts, and it can show widgets.\nOne small board (an RP2040, say) can drive the LCD and read the keys, appearing to the phone as one USB device.\nThe phone has one USB-C port, so that board also needs a hub chip for the e-ink port and charging. Marcin Plaza's Z Flip phone hit the same problem: getting power out of the port took resistor tuning.\nSources: pimoroni.com and tindie.com (BB Q20), github.com/solderparty/i2c_puppet, blog.andreszenteno.com (Plaza build write-up).",
-      "title": "Keyboard and base screen",
+      "text": "QWERTY first, as you asked: BlackBerry Q10/Q20 keyboard boards with an RP2040 and an optical trackpad show up as a USB keyboard and mouse with no app (Solder Party BB Q20, open firmware i2c_puppet; ZitaoTech sells a similar one on Tindie; KeebDeck Basic is the BB Q20's successor).\nThe BlackBerry Q10 phone was about 67 mm wide, so its keyboard fits the module's 72 mm. I couldn't find the bare keyboard's height; measure it, since it sets the length.\nFallback for space: a 3×4 number pad, enough for PINs, dialling and T9.\nA wired keyboard also lets you type the PIN after a reboot with no screen.\nSources: pimoroni.com and tindie.com (BB Q20), github.com/solderparty/i2c_puppet.",
+      "title": "Keyboard",
       "type": "text",
       "width": 400,
-      "x": 640,
-      "y": 2412
+      "x": 2560,
+      "y": 5580
     },
     {
       "height": 540,
+      "id": "face",
+      "text": "At 72 mm wide, every screen above fits upright, with the keyboard under it, BlackBerry style.\nRough face lengths, guessing about 30 mm for the keyboard plus edges: colour memory LCD about 80 mm, 3.6\" or 3.7\" e-ink about 125 mm. These are guesses until the keyboard is measured.\nSo the screen, not the battery, may set the module's length. The 2.7\" colour memory LCD is the one that keeps it pager-sized; the 3.6\" panels land near phone length.\nOne small board (an RP2040, say) drives the screen and reads the keys, and shows up to the phone as one USB device. The phone has one USB-C port, so that board also needs to pass charging through. Marcin Plaza's Z Flip phone hit the same problem: getting power out of the port took resistor tuning.",
+      "title": "Screen and keyboard on one face",
+      "type": "text",
+      "width": 400,
+      "x": 2560,
+      "y": 4464
+    },
+    {
+      "color": "6",
+      "height": 276,
+      "id": "q-screen",
+      "text": "Colour memory LCD, 2.7\" (my pick): colour and fast, smallest module. Not technically e-ink, and lower resolution.\nColour e-ink, 3.6\" Spectra 6: real e-ink colour, but 15 s per change, so mostly a widget page. Near phone length with a keyboard.\nMono e-ink, 3.7\": fast partial refresh and sharp text, no colour. Also near phone length.",
+      "title": "Colour, or fast enough to type on?",
+      "type": "text",
+      "width": 400,
+      "x": 2560,
+      "y": 6696
+    },
+    {
+      "height": 300,
+      "id": "metalio",
+      "text": "Set aside for now. Key facts so they aren't lost: it's an ESP32-S31 microcontroller e-reader, not Android, with open MIT firmware (CloudZao/Metalio-E-INK4-Plus), touch, and high-speed USB.\nPlan when it comes back: the phone draws a virtual display through Shizuku and streams changed regions to it over USB, then Wi-Fi.\nThe full notes are in the repo history.",
+      "title": "On hold: Metalio",
+      "type": "text",
+      "width": 400,
+      "x": 640,
+      "y": 2232
+    },
+    {
+      "height": 564,
       "id": "plan",
-      "text": "Phase 0, on the Xperia: Metalio firmware that shows frames from USB, and the phone app that streams a virtual display to it.\nPhase 1, donor: a cracked Pixel 9 Pro on GrapheneOS. Battery baseline, and the blind PIN test with a USB keyboard.\nPhase 2, screen off: test booting with the panel unplugged, then take it off and measure the bare board and daughterboard.\nPhase 3, layout: the daughterboard on a longer ribbon, and a smaller battery cell, each tested alone.\nPhase 4, keyboard and base screen on one small board, over USB.\nPhase 5, enclosure and antennas: a printed case joining the module and the e-ink, then signal checks.\nPhase 6, colour screen: any USB-C portable monitor through the phone's display output.",
+      "text": "Phase 0, on the Xperia: a dev board driving the chosen screen and keyboard over USB, and a phone app that sends it the time, notifications, calls and texts.\nPhase 1, donor: a cracked Pixel 9 Pro on GrapheneOS. Battery baseline, and the blind PIN test with a USB keyboard.\nPhase 2, screen off: test booting with the panel unplugged, then take it off and measure the bare board and daughterboard.\nPhase 3, layout: the daughterboard on a longer ribbon, and a smaller battery cell, each tested alone.\nPhase 4, one board for screen and keyboard, sized to the module.\nPhase 5, enclosure and antennas: a printed case, then signal checks.\nPhase 6, other screens: a USB-C colour monitor through the display output; the Metalio when it comes back.",
       "title": "Plan: phases",
       "type": "text",
       "width": 400,
@@ -539,14 +566,14 @@
       "y": 0
     },
     {
-      "height": 444,
+      "height": 420,
       "id": "steps",
-      "text": "- [ ] Build and flash the Metalio's stock firmware from source, to prove the toolchain.\n- [ ] On the Xperia, install Shizuku and SideScreen and check apps open on a virtual display.\n- [ ] On a computer, try scrcpy --new-display=684x1216/300 with a minimal launcher, at the reader's exact size.\n- [ ] Buy an unlocked Pixel 9 Pro with a cracked screen whose touch still works.\n- [ ] Install GrapheneOS, use it a day with the screen mostly off, then run the phone check.\n- [ ] Reboot it and type the PIN on a USB keyboard without touching the screen.",
+      "text": "- [ ] Pick the pager screen and order it with a driver board.\n- [ ] Order a BB Q20-style keyboard and measure it.\n- [ ] Wire both to an RP2040 dev board, and check the Xperia sees the keyboard and can send the board something to draw.\n- [ ] Buy an unlocked Pixel 9 Pro with a cracked screen whose touch still works.\n- [ ] Install GrapheneOS, use it a day with the screen mostly off, then run the phone check.\n- [ ] Reboot it and type the PIN on a USB keyboard without touching the screen.",
       "title": "First steps",
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": 804
+      "y": 1116
     },
     {
       "color": "6",
@@ -560,44 +587,33 @@
       "y": 0
     },
     {
-      "color": "6",
-      "height": 204,
-      "id": "q-keys",
-      "text": "QWERTY with trackpad: full typing, and works with the e-ink. Bigger, and adds about the keyboard's depth to the module.\nNumber pad: smallest, covers PINs, calls and T9 texting.",
-      "title": "QWERTY or number pad?",
-      "type": "text",
-      "width": 400,
-      "x": 0,
-      "y": -804
-    },
-    {
       "height": 84,
-      "id": "51ef4d57ae9072a6",
+      "id": "4016049bf82c1f22",
       "text": "",
       "title": "Open questions",
       "type": "text",
       "width": 400,
-      "x": 1280,
-      "y": 0
+      "x": 3200,
+      "y": 6696
     },
     {
       "color": "3",
-      "height": 612,
-      "id": "reply-8",
-      "text": "The canvas is rebuilt around the Pixel 9 Pro. Its separate USB-C daughterboard means the battery is the only thing setting the module's length, so getting under phone size is possible again while keeping GrapheneOS and RCS.\nWhy the 9 Pro, and what to buy\nHow the module goes together, and the two unknowns\nWhat could go wrong when the screen comes off\nThe plan, in phases\nFirst steps: the e-ink side can start now on the Xperia\nHow many days per charge do you want? That sets the battery and the length.\nQWERTY or number pad?\nYour own notes are carried over word for word. I left out the ones that are settled now (board pick, folds, stock OS); they're in the repo history. The note dump's border style didn't carry over.\nColours: cyan is researched facts with sources, orange risks, purple options.",
-      "title": "Reply 8: rebuilt around the Pixel 9 Pro",
+      "height": 588,
+      "id": "reply-9",
+      "text": "Small colour e-ink exists, but only in slow kinds: every change takes 15 to 20 seconds. That's fine for a widget page but too slow for typing. If colour and speed both matter, a 2.7\" colour memory LCD (reflective, e-ink-like, but not e-ink) is the closest fit, and it keeps the module smallest.\nThe screens compared\nHow screen and keyboard fit on a 72 mm face, and why the screen may set the length\nQWERTY, with a number pad as the fallback\nColour, or fast enough to type on?\nHow many days per charge do you want?\nThe plan and first steps now start with the pager screen and keyboard on the Xperia.\nThe Metalio is on hold, with a short note so the key facts aren't lost. Your notes are carried over word for word.\nColours: cyan is researched facts with sources, orange risks, purple options.",
+      "title": "Reply 9: small e-ink pager screen, Metalio on hold",
       "type": "text",
       "width": 400,
-      "x": -640,
-      "y": 0
+      "x": 0,
+      "y": -1116
     }
   ],
   "notegraph": {
     "edited": [],
     "grid": {
-      "height": 804,
+      "height": 1116,
       "width": 640
     },
-    "open": [ "reply-8"]
+    "open": [ "reply-9"]
   }
 }
