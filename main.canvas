@@ -427,48 +427,172 @@
       "id": "reply-12-p2-hub-power-p0",
       "toNode": "hub-power",
       "toSide": "left"
+    },
+    {
+      "fromNode": "nobatt",
+      "fromSide": "right",
+      "id": "nobatt-p0-layout-p4",
+      "label": "answers",
+      "toNode": "layout",
+      "toParagraph": 3,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "nobatt",
+      "fromParagraph": 4,
+      "fromSide": "right",
+      "id": "nobatt-p5-hub-power-p3",
+      "label": "or",
+      "toNode": "hub-power",
+      "toParagraph": 2,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "batt-q",
+      "fromSide": "right",
+      "id": "batt-q-p0-nobatt-p0",
+      "toNode": "nobatt",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "batt-q",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "batt-q-p1-hub-p0",
+      "label": "powers",
+      "toNode": "hub",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "nobatt-risk",
+      "fromSide": "right",
+      "id": "nobatt-risk-p0-batt-q-p0",
+      "toNode": "batt-q",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "nobatt-test",
+      "fromSide": "right",
+      "id": "nobatt-test-p0-nobatt-risk-p0",
+      "label": "checks",
+      "toNode": "nobatt-risk",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "nobatt-test",
+      "fromSide": "right",
+      "id": "nobatt-test-p0-plan-p3",
+      "label": "part of",
+      "toNode": "plan",
+      "toParagraph": 2,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "batt-q",
+      "fromSide": "right",
+      "id": "batt-q-p0-3507617998e843a7-p0",
+      "toNode": "3507617998e843a7",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-13",
+      "fromSide": "right",
+      "id": "reply-13-p0-reply-12-p0",
+      "label": "then",
+      "toNode": "reply-12",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-13",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "reply-13-p2-nobatt-p0",
+      "toNode": "nobatt",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-13",
+      "fromParagraph": 2,
+      "fromSide": "right",
+      "id": "reply-13-p3-batt-q-p0",
+      "toNode": "batt-q",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-13",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "reply-13-p4-nobatt-risk-p0",
+      "toNode": "nobatt-risk",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-13",
+      "fromParagraph": 4,
+      "fromSide": "right",
+      "id": "reply-13-p5-nobatt-test-p0",
+      "toNode": "nobatt-test",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-13",
+      "fromParagraph": 5,
+      "fromSide": "right",
+      "id": "reply-13-p6-3507617998e843a7-p0",
+      "toNode": "3507617998e843a7",
+      "toSide": "left"
     }
   ],
   "nodes": [
     {
-      "height": 5628,
+      "height": 6636,
       "id": "bff59c603d2384ff",
       "label": "Paul's notes",
       "notegraphKind": "column",
       "type": "group",
       "width": 640,
-      "x": 520,
-      "y": 2352
+      "x": 1160,
+      "y": 2784
     },
     {
-      "height": 4020,
+      "height": 4740,
       "id": "3345444524056695",
       "label": "Phone module",
       "notegraphKind": "column",
       "type": "group",
       "width": 640,
-      "x": 1800,
-      "y": 2352
+      "x": 2440,
+      "y": 2784
     },
     {
-      "height": 4824,
+      "height": 5688,
       "id": "0a44a864d07909ca",
       "label": "Pager screen, Pi and hub",
       "notegraphKind": "column",
       "type": "group",
       "width": 640,
-      "x": 3080,
-      "y": 2352
+      "x": 3720,
+      "y": 2784
     },
     {
-      "height": 1608,
+      "height": 1896,
       "id": "343e41eb760cb606",
       "label": "Plan",
       "notegraphKind": "column",
       "type": "group",
       "width": 640,
-      "x": 520,
+      "x": 1160,
       "y": -60
+    },
+    {
+      "height": 3792,
+      "id": "8c8aa66700098d9e",
+      "label": "Phone power",
+      "notegraphKind": "column",
+      "type": "group",
+      "width": 640,
+      "x": -120,
+      "y": 1836
     },
     {
       "height": 684,
@@ -477,8 +601,8 @@
       "title": "goals and context",
       "type": "text",
       "width": 400,
-      "x": 640,
-      "y": 2412
+      "x": 1280,
+      "y": 2844
     },
     {
       "height": 660,
@@ -487,8 +611,8 @@
       "title": "note dump",
       "type": "text",
       "width": 400,
-      "x": 640,
-      "y": 3216
+      "x": 1280,
+      "y": 3792
     },
     {
       "height": 204,
@@ -497,8 +621,8 @@
       "title": "where I'm at",
       "type": "text",
       "width": 400,
-      "x": 640,
-      "y": 4020
+      "x": 1280,
+      "y": 4740
     },
     {
       "height": 252,
@@ -507,8 +631,8 @@
       "title": "screen attachment",
       "type": "text",
       "width": 400,
-      "x": 640,
-      "y": 4824
+      "x": 1280,
+      "y": 5688
     },
     {
       "height": 204,
@@ -517,8 +641,8 @@
       "title": "I/O",
       "type": "text",
       "width": 400,
-      "x": 640,
-      "y": 5628
+      "x": 1280,
+      "y": 6636
     },
     {
       "height": 180,
@@ -527,8 +651,8 @@
       "title": "antenna",
       "type": "text",
       "width": 400,
-      "x": 640,
-      "y": 6432
+      "x": 1280,
+      "y": 7584
     },
     {
       "defaults": "#!/bin/bash\ngit add main.canvas\ngit commit main.canvas -m 'commit from notegraph'\ngit push",
@@ -540,8 +664,8 @@
       "title": "git push",
       "type": "log",
       "width": 400,
-      "x": 640,
-      "y": 7236
+      "x": 1280,
+      "y": 8532
     },
     {
       "color": "5",
@@ -551,8 +675,8 @@
       "title": "Donor: Pixel 9 Pro",
       "type": "text",
       "width": 400,
-      "x": 1920,
-      "y": 2412
+      "x": 2560,
+      "y": 2844
     },
     {
       "height": 612,
@@ -561,8 +685,8 @@
       "title": "Module layout",
       "type": "text",
       "width": 400,
-      "x": 1920,
-      "y": 3216
+      "x": 2560,
+      "y": 3792
     },
     {
       "color": "2",
@@ -572,8 +696,8 @@
       "title": "Risks: removing the screen",
       "type": "text",
       "width": 400,
-      "x": 1920,
-      "y": 4020
+      "x": 2560,
+      "y": 4740
     },
     {
       "height": 396,
@@ -582,8 +706,8 @@
       "title": "Battery life",
       "type": "text",
       "width": 400,
-      "x": 1920,
-      "y": 4824
+      "x": 2560,
+      "y": 5688
     },
     {
       "defaults": "# Plug the phone in with USB debugging on, then click Run, or: sh ./logs/phone-check.log\n{\n  adb shell getprop ro.product.model\n  adb shell getprop ro.build.version.incremental\n  adb shell dumpsys battery\n  adb shell dumpsys batterystats --charged | grep -iE \"discharge|screen off|time on battery|estimated battery capacity\" | head -n 40\n  exit\n} > \"$0\" 2>&1",
@@ -595,8 +719,8 @@
       "title": "Phone check: battery baseline",
       "type": "log",
       "width": 400,
-      "x": 1920,
-      "y": 5628
+      "x": 2560,
+      "y": 6636
     },
     {
       "color": "5",
@@ -606,8 +730,8 @@
       "title": "Pager screen: HyperPixel 4.0",
       "type": "text",
       "width": 400,
-      "x": 3200,
-      "y": 2412
+      "x": 3840,
+      "y": 2844
     },
     {
       "height": 636,
@@ -616,8 +740,8 @@
       "title": "How the phone drives it",
       "type": "text",
       "width": 400,
-      "x": 3200,
-      "y": 3216
+      "x": 3840,
+      "y": 3792
     },
     {
       "height": 612,
@@ -626,8 +750,8 @@
       "title": "USB hub: SD card and headphone jack",
       "type": "text",
       "width": 400,
-      "x": 3200,
-      "y": 4020
+      "x": 3840,
+      "y": 4740
     },
     {
       "height": 516,
@@ -636,8 +760,8 @@
       "title": "Keyboard",
       "type": "text",
       "width": 400,
-      "x": 3200,
-      "y": 4824
+      "x": 3840,
+      "y": 5688
     },
     {
       "height": 372,
@@ -646,8 +770,8 @@
       "title": "Fitting it together",
       "type": "text",
       "width": 400,
-      "x": 3200,
-      "y": 5628
+      "x": 3840,
+      "y": 6636
     },
     {
       "color": "2",
@@ -657,8 +781,8 @@
       "title": "Risks: Pi and hub",
       "type": "text",
       "width": 400,
-      "x": 3200,
-      "y": 6432
+      "x": 3840,
+      "y": 7584
     },
     {
       "height": 300,
@@ -667,8 +791,8 @@
       "title": "On hold: Metalio",
       "type": "text",
       "width": 400,
-      "x": 0,
-      "y": 1608
+      "x": 640,
+      "y": 1896
     },
     {
       "height": 612,
@@ -677,7 +801,7 @@
       "title": "Plan: phases",
       "type": "text",
       "width": 400,
-      "x": 640,
+      "x": 1280,
       "y": 0
     },
     {
@@ -687,8 +811,8 @@
       "title": "First steps",
       "type": "text",
       "width": 400,
-      "x": 640,
-      "y": 804
+      "x": 1280,
+      "y": 948
     },
     {
       "color": "6",
@@ -698,7 +822,7 @@
       "title": "How many days per charge?",
       "type": "text",
       "width": 400,
-      "x": 0,
+      "x": 640,
       "y": 0
     },
     {
@@ -708,7 +832,7 @@
       "title": "Open questions",
       "type": "text",
       "width": 400,
-      "x": 1280,
+      "x": 1920,
       "y": 0
     },
     {
@@ -719,8 +843,8 @@
       "title": "Reply 11: minimal Pi, plus SD card and headphone jack",
       "type": "text",
       "width": 400,
-      "x": 0,
-      "y": 804
+      "x": 640,
+      "y": 948
     },
     {
       "height": 636,
@@ -729,8 +853,8 @@
       "title": "Powering the phone through the hub",
       "type": "text",
       "width": 400,
-      "x": 1280,
-      "y": 804
+      "x": 1920,
+      "y": 948
     },
     {
       "color": "3",
@@ -740,16 +864,70 @@
       "title": "Reply 12: yes, the hub can power the phone",
       "type": "text",
       "width": 400,
-      "x": 640,
-      "y": 1608
+      "x": 1280,
+      "y": 1896
+    },
+    {
+      "color": "5",
+      "height": 828,
+      "id": "nobatt",
+      "text": "No one has published a Pixel 9 or 9 Pro running with no battery, so this is untested ground. Here's what is known.\nThe fuel gauge isn't in the battery: on the Pixel 8 and 9 families it's part of the power chip on the main board. It measures current in and out and runs a model of the cell to estimate charge.\nThe pack does carry a small memory chip (an EEPROM on an I2C bus) holding its part number, dates and a battery ID. The phone uses that ID to pick the gauge's cell model. One Pixel 8 Pro bring-up found the phone didn't need that chip to boot.\nThe battery connector's pinout isn't published. Expect power and ground on several pins each, a temperature sensor (thermistor) line, and the EEPROM's two I2C lines. Confirm them with a multimeter on the donor's original pack.\nPixel 8 and newer already have a supported \"run from USB\" mode: with Charging optimization set to Limit to 80%, the phone stops using the battery once it reaches 80% and runs off the charger. It still needs the battery fitted.\nSources: github.com/derekross/linux-omarchy-mobile PR 175 (Pixel 8 Pro battery EEPROM), github.com/derekross/linux-omamobile PR 294 (Pixel 9a fuel gauge), mobilesyrup.com and howtogeek.com (Pixel bypass charging).",
+      "title": "Running the Pixel without its battery",
+      "type": "text",
+      "width": 400,
+      "x": 0,
+      "y": 1896
+    },
+    {
+      "color": "6",
+      "height": 564,
+      "id": "batt-q",
+      "text": "One battery, shared (my pick): a new cell, sized to fit behind the screen, wired to the phone's battery connector through the protection board and memory chip cut from the original pack. The hub and Pi run from the same cell through a 5 V converter. No second battery, no conversion loss for the phone.\nBattery eliminator: the module's battery feeds a regulated supply of about 3.9 V into the phone's battery pins, with a resistor in place of the thermistor. Fed from a single cell, this is the shared-battery option plus an extra converter, so it only makes sense if the module's battery is a different voltage.\nOriginal battery plus bypass charging: keep the 9 Pro's own battery and let the hub feed the phone over USB with the 80% limit on, so the phone runs off the hub. Safest and fully supported, but two batteries and the original's size.",
+      "title": "How to power the phone",
+      "type": "text",
+      "width": 400,
+      "x": 0,
+      "y": 2844
+    },
+    {
+      "color": "2",
+      "height": 564,
+      "id": "nobatt-risk",
+      "text": "Current spikes: the modem and processor pull several amps in short bursts. A cell handles that easily; a regulator may sag and reboot the phone mid-call. Use a supply rated well above the peak, with big capacitors at the connector.\nWrong charge reading: the gauge's model is for Google's cell. With a different cell, or a supply, the percentage may be wrong and the phone may shut down early. Maxim-style gauges learn a new cell's capacity over a few cycles, but that's unconfirmed on a Pixel.\nCharging: the phone will try to charge whatever is on its battery pins. With an eliminator, block that with the thermistor resistor and a diode, or it will push current back into the supply.\nLithium safety: any bare cell needs the protection board, and the module needs space to let a swollen cell expand.",
+      "title": "Risks: no original battery",
+      "type": "text",
+      "width": 400,
+      "x": 0,
+      "y": 3792
+    },
+    {
+      "height": 468,
+      "id": "nobatt-test",
+      "text": "- [ ] Before opening anything, set Charging optimization to Limit to 80% and confirm the phone runs off a charger with the battery held at 80%.\n- [ ] With the original pack out, map its connector with a multimeter: power, ground, thermistor resistance, and the two I2C lines.\n- [ ] Power the phone from a bench supply at 3.9 V, current-limited to about 5 A, through the original pack's board. Check it boots, then make a call and run mobile data to test the spikes.\n- [ ] Check the reported battery percentage and health against what you supply.\n- [ ] Only then wire a new cell or the eliminator in.",
+      "title": "Test on the donor before choosing",
+      "type": "text",
+      "width": 400,
+      "x": 0,
+      "y": 4740
+    },
+    {
+      "color": "3",
+      "height": 468,
+      "id": "reply-13",
+      "text": "Probably possible, but untested on a Pixel 9: the fuel gauge is on the main board, and the pack only adds a thermistor and a small memory chip, which one Pixel 8 Pro didn't need to boot. Powered from the module's battery, though, an eliminator is just a shared battery with an extra converter. Wiring one new cell straight to the phone's connector is simpler.\nWhat's known about the battery connector and fuel gauge\nThe three ways to power the phone, and my pick\nWhat could go wrong\nWhat to test on the donor before choosing\nWhich way do you want to go?",
+      "title": "Reply 13: no battery is possible, one shared battery is simpler",
+      "type": "text",
+      "width": 400,
+      "x": 1920,
+      "y": 1896
     }
   ],
   "notegraph": {
     "edited": [],
     "grid": {
-      "height": 804,
+      "height": 948,
       "width": 640
     },
-    "open": [ "reply-12", "reply-11"]
+    "open": [ "reply-13", "reply-12", "reply-11"]
   }
 }
