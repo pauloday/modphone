@@ -383,6 +383,50 @@
       "id": "reply-11-p10-metalio-p0",
       "toNode": "metalio",
       "toSide": "left"
+    },
+    {
+      "fromNode": "hub-power",
+      "fromParagraph": 0,
+      "fromSide": "right",
+      "id": "hub-power-p1-hp-risk-p2",
+      "label": "answers",
+      "toNode": "hp-risk",
+      "toParagraph": 1,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "hub-power",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "hub-power-p4-layout-p4",
+      "label": "may skip",
+      "toNode": "layout",
+      "toParagraph": 3,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "hub-power",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "hub-power-p2-hub-p0",
+      "toNode": "hub",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-12",
+      "fromSide": "right",
+      "id": "reply-12-p0-reply-11-p0",
+      "label": "then",
+      "toNode": "reply-11",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "reply-12",
+      "fromParagraph": 1,
+      "fromSide": "right",
+      "id": "reply-12-p2-hub-power-p0",
+      "toNode": "hub-power",
+      "toSide": "left"
     }
   ],
   "nodes": [
@@ -677,6 +721,27 @@
       "width": 400,
       "x": 0,
       "y": 804
+    },
+    {
+      "height": 636,
+      "id": "hub-power",
+      "text": "Yes. USB-C keeps power and data roles separate, so the phone can be the USB host for the hub's devices while the hub charges it. USB-C docks with charge passthrough do exactly this, and Pixels generally work with them.\nSo the module's battery feeds a charger chip on the hub, which powers the Pi, screen, keyboard, SD reader and headphone DAC, and charges the phone over the same port.\nIt doesn't remove the phone's own battery: phones generally won't run on USB power alone, so a cell stays on the phone's battery connector.\nThat cell can be the original 9 Pro battery if it fits behind the 97 mm screen, which would skip the battery-swap question entirely. Measure it on the donor.\nCosts: two batteries, and some energy lost converting from one to the other, maybe 10 to 20%. That's my estimate, not measured. Turning on the phone's charge limit (80%) keeps the always-topped-up battery from wearing out early.",
+      "title": "Powering the phone through the hub",
+      "type": "text",
+      "width": 400,
+      "x": 1280,
+      "y": 804
+    },
+    {
+      "color": "3",
+      "height": 252,
+      "id": "reply-12",
+      "text": "Yes: a hub with charge passthrough lets the module's battery charge the phone while the phone runs the hub's devices. The phone still needs a cell on its own connector, but if the original battery fits behind the screen, no battery swap is needed.\nHow it works, and what it costs",
+      "title": "Reply 12: yes, the hub can power the phone",
+      "type": "text",
+      "width": 400,
+      "x": 640,
+      "y": 1608
     }
   ],
   "notegraph": {
@@ -685,6 +750,6 @@
       "height": 804,
       "width": 640
     },
-    "open": [ "reply-11"]
+    "open": [ "reply-12", "reply-11"]
   }
 }
