@@ -96,20 +96,38 @@
       "toSide": "left"
     },
     {
-      "fromNode": "screens",
+      "fromNode": "hp",
       "fromSide": "right",
-      "id": "screens-p0-goals-p9",
+      "id": "hp-p0-goals-p9",
       "label": "for",
       "toNode": "goals",
       "toParagraph": 8,
       "toSide": "left"
     },
     {
-      "fromNode": "screens",
-      "fromParagraph": 6,
+      "fromNode": "hp",
+      "fromParagraph": 1,
       "fromSide": "right",
-      "id": "screens-p7-q-screen-p0",
-      "toNode": "q-screen",
+      "id": "hp-p2-drive-p0",
+      "label": "so",
+      "toNode": "drive",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "drive",
+      "fromParagraph": 2,
+      "fromSide": "right",
+      "id": "drive-p3-keys-p0",
+      "toNode": "keys",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "drive",
+      "fromParagraph": 3,
+      "fromSide": "right",
+      "id": "drive-p4-attach-p0",
+      "label": "as you asked",
+      "toNode": "attach",
       "toSide": "left"
     },
     {
@@ -122,47 +140,55 @@
     },
     {
       "fromNode": "keys",
-      "fromParagraph": 3,
+      "fromParagraph": 2,
       "fromSide": "right",
-      "id": "keys-p4-risks-p2",
+      "id": "keys-p3-risks-p2",
       "label": "types the PIN",
       "toNode": "risks",
       "toParagraph": 1,
       "toSide": "left"
     },
     {
-      "fromNode": "face",
-      "fromParagraph": 1,
+      "fromNode": "stack",
+      "fromParagraph": 0,
       "fromSide": "right",
-      "id": "face-p2-keys-p2",
+      "id": "stack-p1-keys-p2",
       "label": "needs",
       "toNode": "keys",
       "toParagraph": 1,
       "toSide": "left"
     },
     {
-      "fromNode": "face",
+      "fromNode": "stack",
       "fromParagraph": 2,
       "fromSide": "right",
-      "id": "face-p3-layout-p0",
-      "label": "competes with",
+      "id": "stack-p3-layout-p0",
+      "label": "relaxes",
       "toNode": "layout",
       "toSide": "left"
     },
     {
-      "fromNode": "face",
-      "fromParagraph": 2,
+      "fromNode": "hp-risk",
+      "fromParagraph": 0,
       "fromSide": "right",
-      "id": "face-p3-screens-p6",
-      "toNode": "screens",
-      "toParagraph": 5,
+      "id": "hp-risk-p1-power-p0",
+      "toNode": "power",
       "toSide": "left"
     },
     {
-      "fromNode": "q-screen",
+      "fromNode": "hp-risk",
+      "fromParagraph": 2,
       "fromSide": "right",
-      "id": "q-screen-p0-face-p0",
-      "toNode": "face",
+      "id": "hp-risk-p3-keys-p3",
+      "toNode": "keys",
+      "toParagraph": 2,
+      "toSide": "left"
+    },
+    {
+      "fromNode": "hp-risk",
+      "fromSide": "right",
+      "id": "hp-risk-p0-drive-p0",
+      "toNode": "drive",
       "toSide": "left"
     },
     {
@@ -177,8 +203,8 @@
       "fromNode": "plan",
       "fromParagraph": 0,
       "fromSide": "right",
-      "id": "plan-p1-face-p0",
-      "toNode": "face",
+      "id": "plan-p1-drive-p0",
+      "toNode": "drive",
       "toSide": "left"
     },
     {
@@ -208,9 +234,9 @@
     },
     {
       "fromNode": "plan",
-      "fromParagraph": 6,
+      "fromParagraph": 5,
       "fromSide": "right",
-      "id": "plan-p7-metalio-p0",
+      "id": "plan-p6-metalio-p0",
       "toNode": "metalio",
       "toSide": "left"
     },
@@ -227,147 +253,140 @@
       "fromNode": "steps",
       "fromParagraph": 0,
       "fromSide": "right",
-      "id": "steps-p1-q-screen-p0",
-      "toNode": "q-screen",
+      "id": "steps-p1-hp-p0",
+      "toNode": "hp",
       "toSide": "left"
     },
     {
       "fromNode": "steps",
-      "fromParagraph": 4,
+      "fromParagraph": 5,
       "fromSide": "right",
-      "id": "steps-p5-phone-check-p0",
+      "id": "steps-p6-phone-check-p0",
       "toNode": "phone-check",
       "toSide": "left"
     },
     {
       "fromNode": "q-batt",
       "fromSide": "right",
-      "id": "q-batt-p0-layout-p2",
-      "toNode": "layout",
-      "toParagraph": 1,
-      "toSide": "left"
-    },
-    {
-      "fromNode": "q-screen",
-      "fromSide": "right",
-      "id": "q-screen-p0-4016049bf82c1f22-p0",
-      "toNode": "4016049bf82c1f22",
+      "id": "q-batt-p0-stack-p3",
+      "toNode": "stack",
+      "toParagraph": 2,
       "toSide": "left"
     },
     {
       "fromNode": "q-batt",
       "fromSide": "right",
-      "id": "q-batt-p0-4016049bf82c1f22-p0",
-      "toNode": "4016049bf82c1f22",
+      "id": "q-batt-p0-a302bb1315d428d9-p0",
+      "toNode": "a302bb1315d428d9",
       "toSide": "left"
     },
     {
-      "fromNode": "reply-9",
+      "fromNode": "reply-10",
       "fromSide": "right",
-      "id": "reply-9-p0-goals-p0",
+      "id": "reply-10-p0-goals-p0",
       "label": "answers",
       "toNode": "goals",
       "toSide": "left"
     },
     {
-      "fromNode": "reply-9",
+      "fromNode": "reply-10",
       "fromParagraph": 1,
       "fromSide": "right",
-      "id": "reply-9-p2-screens-p0",
-      "toNode": "screens",
+      "id": "reply-10-p2-hp-p0",
+      "toNode": "hp",
       "toSide": "left"
     },
     {
-      "fromNode": "reply-9",
+      "fromNode": "reply-10",
       "fromParagraph": 2,
       "fromSide": "right",
-      "id": "reply-9-p3-face-p0",
-      "toNode": "face",
+      "id": "reply-10-p3-drive-p0",
+      "toNode": "drive",
       "toSide": "left"
     },
     {
-      "fromNode": "reply-9",
+      "fromNode": "reply-10",
       "fromParagraph": 3,
       "fromSide": "right",
-      "id": "reply-9-p4-keys-p0",
+      "id": "reply-10-p4-keys-p0",
       "toNode": "keys",
       "toSide": "left"
     },
     {
-      "fromNode": "reply-9",
+      "fromNode": "reply-10",
       "fromParagraph": 4,
       "fromSide": "right",
-      "id": "reply-9-p5-q-screen-p0",
-      "toNode": "q-screen",
+      "id": "reply-10-p5-stack-p0",
+      "toNode": "stack",
       "toSide": "left"
     },
     {
-      "fromNode": "reply-9",
+      "fromNode": "reply-10",
       "fromParagraph": 5,
       "fromSide": "right",
-      "id": "reply-9-p6-q-batt-p0",
-      "toNode": "q-batt",
+      "id": "reply-10-p6-hp-risk-p0",
+      "toNode": "hp-risk",
       "toSide": "left"
     },
     {
-      "fromNode": "reply-9",
+      "fromNode": "reply-10",
       "fromParagraph": 6,
       "fromSide": "right",
-      "id": "reply-9-p7-plan-p0",
+      "id": "reply-10-p7-plan-p0",
       "toNode": "plan",
       "toSide": "left"
     },
     {
-      "fromNode": "reply-9",
+      "fromNode": "reply-10",
       "fromParagraph": 7,
       "fromSide": "right",
-      "id": "reply-9-p8-metalio-p0",
-      "toNode": "metalio",
+      "id": "reply-10-p8-q-batt-p0",
+      "toNode": "q-batt",
       "toSide": "left"
     },
     {
-      "fromNode": "reply-9",
-      "fromParagraph": 4,
+      "fromNode": "reply-10",
+      "fromParagraph": 8,
       "fromSide": "right",
-      "id": "reply-9-p5-4016049bf82c1f22-p0",
-      "toNode": "4016049bf82c1f22",
+      "id": "reply-10-p9-metalio-p0",
+      "toNode": "metalio",
       "toSide": "left"
     }
   ],
   "nodes": [
     {
-      "height": 7812,
-      "id": "1a8dbc3065cf2ff4",
+      "height": 5628,
+      "id": "cf17ba21f9480c4e",
       "label": "Paul's notes",
       "notegraphKind": "column",
       "type": "group",
       "width": 640,
-      "x": -120,
-      "y": 3288
+      "x": 1160,
+      "y": -60
     },
     {
-      "height": 5580,
-      "id": "b727c8840dff9802",
+      "height": 4020,
+      "id": "e4ec793fddd9f3d1",
       "label": "Phone module",
       "notegraphKind": "column",
       "type": "group",
       "width": 640,
-      "x": 1160,
-      "y": 3288
+      "x": 2440,
+      "y": -60
     },
     {
-      "height": 4464,
-      "id": "d56ced31f68203e0",
+      "height": 4020,
+      "id": "d43936f26fbda585",
       "label": "Pager screen and keyboard",
       "notegraphKind": "column",
       "type": "group",
       "width": 640,
-      "x": 2440,
-      "y": 3288
+      "x": 3720,
+      "y": -60
     },
     {
-      "height": 2232,
-      "id": "fba2e89026bc6089",
+      "height": 1608,
+      "id": "b7f3687d4d3e9c3a",
       "label": "Plan",
       "notegraphKind": "column",
       "type": "group",
@@ -382,8 +401,8 @@
       "title": "goals and context",
       "type": "text",
       "width": 400,
-      "x": 0,
-      "y": 3348
+      "x": 1280,
+      "y": 0
     },
     {
       "height": 660,
@@ -392,8 +411,8 @@
       "title": "note dump",
       "type": "text",
       "width": 400,
-      "x": 0,
-      "y": 4464
+      "x": 1280,
+      "y": 804
     },
     {
       "height": 204,
@@ -402,8 +421,8 @@
       "title": "where I'm at",
       "type": "text",
       "width": 400,
-      "x": 0,
-      "y": 5580
+      "x": 1280,
+      "y": 1608
     },
     {
       "height": 252,
@@ -412,8 +431,8 @@
       "title": "screen attachment",
       "type": "text",
       "width": 400,
-      "x": 0,
-      "y": 6696
+      "x": 1280,
+      "y": 2412
     },
     {
       "height": 204,
@@ -422,8 +441,8 @@
       "title": "I/O",
       "type": "text",
       "width": 400,
-      "x": 0,
-      "y": 7812
+      "x": 1280,
+      "y": 3216
     },
     {
       "height": 180,
@@ -432,8 +451,8 @@
       "title": "antenna",
       "type": "text",
       "width": 400,
-      "x": 0,
-      "y": 8928
+      "x": 1280,
+      "y": 4020
     },
     {
       "defaults": "#!/bin/bash\ngit add main.canvas\ngit commit main.canvas -m 'commit from notegraph'\ngit push",
@@ -445,8 +464,8 @@
       "title": "git push",
       "type": "log",
       "width": 400,
-      "x": 0,
-      "y": 10044
+      "x": 1280,
+      "y": 4824
     },
     {
       "color": "5",
@@ -456,8 +475,8 @@
       "title": "Donor: Pixel 9 Pro",
       "type": "text",
       "width": 400,
-      "x": 1280,
-      "y": 3348
+      "x": 2560,
+      "y": 0
     },
     {
       "height": 612,
@@ -466,8 +485,8 @@
       "title": "Module layout",
       "type": "text",
       "width": 400,
-      "x": 1280,
-      "y": 4464
+      "x": 2560,
+      "y": 804
     },
     {
       "color": "2",
@@ -477,18 +496,18 @@
       "title": "Risks: removing the screen",
       "type": "text",
       "width": 400,
-      "x": 1280,
-      "y": 5580
+      "x": 2560,
+      "y": 1608
     },
     {
-      "height": 372,
+      "height": 396,
       "id": "power",
-      "text": "With the display off, a phone mostly pays for the modem, Wi-Fi and Bluetooth scanning, and background apps.\nRough guess, not measured: a Pixel idles at about 1% an hour with the screen off, so 3 to 5 days of standby on the full battery. The phone check gives the real number.\nBiggest levers: few background apps, LTE only, Wi-Fi off when away.\nAn e-ink pager screen draws power only while it changes, so it barely shows up in the total. Redraw on events, not on a timer.",
+      "text": "With the display off, a phone mostly pays for the modem, Wi-Fi and Bluetooth scanning, and background apps.\nRough guess, not measured: a Pixel idles at about 1% an hour with the screen off, so 3 to 5 days of standby on the full battery. The phone check gives the real number.\nBiggest levers: few background apps, LTE only, Wi-Fi off when away.\nThe HyperPixel is a backlit LCD with a small computer behind it, so the screen now matters as much as the modem. Keep it off unless you are looking at it.",
       "title": "Battery life",
       "type": "text",
       "width": 400,
-      "x": 1280,
-      "y": 6696
+      "x": 2560,
+      "y": 2412
     },
     {
       "defaults": "# Plug the phone in with USB debugging on, then click Run, or: sh ./logs/phone-check.log\n{\n  adb shell getprop ro.product.model\n  adb shell getprop ro.build.version.incremental\n  adb shell dumpsys battery\n  adb shell dumpsys batterystats --charged | grep -iE \"discharge|screen off|time on battery|estimated battery capacity\" | head -n 40\n  exit\n} > \"$0\" 2>&1",
@@ -500,65 +519,75 @@
       "title": "Phone check: battery baseline",
       "type": "log",
       "width": 400,
-      "x": 1280,
-      "y": 7812
+      "x": 2560,
+      "y": 3216
     },
     {
       "color": "5",
-      "height": 996,
-      "id": "screens",
-      "text": "| screen | size (mm) | pixels | colours | refresh |\n|---|---|---|---|---|\n| Waveshare 3.6\" e-Paper (E), E Ink Spectra 6 | 86.6 × 56 | 600 × 400 | 6 | 15 s full, no partial |\n| Waveshare 3.7\" e-Paper (G) | 93 × 53 | 416 × 240 | black, white, red, yellow | 12–20 s, no partial |\n| Waveshare 3.7\" e-Paper, mono | 93.3 × 54.9 | 480 × 280 | black, white, 4 greys | 3 s full, 0.3 s partial |\n| JDI LPM027M128B colour memory LCD (not e-ink) | 61.8 × 40.1 | 400 × 240 | 8 | fast, several times a second |\nSmall colour e-ink today means E Ink Spectra 6 or red/yellow panels: good colour, but every change is a 15 to 20 second full flash. Fine for a widget page that updates every few minutes; too slow for typing a text or scrolling a list. Kaleido 3, the faster colour e-ink in e-readers, starts at 6 inches.\nMono e-ink with partial refresh redraws a line of text in about 0.3 s, so it suits a pager you type on.\nThe colour memory LCD isn't e-ink but looks and behaves like it: reflective, readable in sun, microwatts to hold an image, and fast enough to type on. It's the smallest option and the only one that is both colour and quick. The same kind of screen is in Garmin watches.\nAll of these talk SPI, so a small microcontroller drives them and the phone sends it what to draw.\nSources: waveshare.com (3.6\" e-Paper HAT+ (E), 3.7\" e-Paper HAT+ (G), 3.7\" e-Paper, 4\" e-Paper (E)), lcds-screen.com (JDI LPM027M128B), eink.com (Kaleido 3 sizes).",
-      "title": "Pager screen options",
+      "height": 420,
+      "id": "hp",
+      "text": "4.0\" IPS LCD, 800 × 480, 60 fps, with a capacitive touch version. Board 58.5 × 97 × 12 mm including its header; active area 86.4 × 51.8 mm. Fits the module's 72 mm width upright.\nIt's a Raspberry Pi screen: it plugs into the Pi's 40-pin header and uses nearly every pin for a fast parallel (DPI) link. A phone can't drive it directly, so a Pi has to sit behind it.\nIt's a backlit LCD, not e-ink: sharp and fast, but it draws power whenever the backlight is on. Pimoroni notes the backlight stays lit after the Pi shuts down.\nSource: shop.pimoroni.com (HyperPixel 4.0).",
+      "title": "Pager screen: HyperPixel 4.0",
       "type": "text",
       "width": 400,
-      "x": 2560,
-      "y": 3348
+      "x": 3840,
+      "y": 0
     },
     {
-      "height": 492,
+      "height": 564,
+      "id": "drive",
+      "text": "A Raspberry Pi Zero 2 W (65 × 30 mm) behind the screen runs scrcpy, which shows an Android display on the HyperPixel and sends touches back. No custom phone app needed to start.\nscrcpy's --new-display option makes a separate Android display at the screen's size (for example 480x800), with its own launcher, so the pager has its own home screen.\nA keyboard plugged into the Pi is passed through to Android by scrcpy, so the BlackBerry keyboard works too.\nLink: Wi-Fi first, because it works today. A USB link later, with the phone as host powering the Pi and the Pi acting as a USB network adapter, should work but I haven't confirmed it.\nThe cost: USB debugging has to stay on and trusted for scrcpy. On GrapheneOS that's a real security trade-off, worth revisiting once a purpose-built link replaces scrcpy.",
+      "title": "How the phone drives it",
+      "type": "text",
+      "width": 400,
+      "x": 3840,
+      "y": 804
+    },
+    {
+      "height": 516,
       "id": "keys",
-      "text": "QWERTY first, as you asked: BlackBerry Q10/Q20 keyboard boards with an RP2040 and an optical trackpad show up as a USB keyboard and mouse with no app (Solder Party BB Q20, open firmware i2c_puppet; ZitaoTech sells a similar one on Tindie; KeebDeck Basic is the BB Q20's successor).\nThe BlackBerry Q10 phone was about 67 mm wide, so its keyboard fits the module's 72 mm. I couldn't find the bare keyboard's height; measure it, since it sets the length.\nFallback for space: a 3×4 number pad, enough for PINs, dialling and T9.\nA wired keyboard also lets you type the PIN after a reboot with no screen.\nSources: pimoroni.com and tindie.com (BB Q20), github.com/solderparty/i2c_puppet.",
+      "text": "QWERTY first, as you asked: BlackBerry Q10/Q20 keyboard boards with an RP2040 and an optical trackpad show up as a USB keyboard and mouse with no setup (Solder Party BB Q20, open firmware i2c_puppet; ZitaoTech sells a similar one on Tindie; KeebDeck Basic is the BB Q20's successor).\nThe BlackBerry Q10 phone was about 67 mm wide, so its keyboard fits the 72 mm module. I couldn't find the bare keyboard's height; measure it, since it adds to the length.\nPlug it into the Pi for everyday use. For typing the PIN after a reboot, it may need to go straight into the phone, since scrcpy depends on the phone's debugging link being up.\nFallback for space: a 3×4 number pad.\nSources: pimoroni.com and tindie.com (BB Q20), github.com/solderparty/i2c_puppet.",
       "title": "Keyboard",
       "type": "text",
       "width": 400,
-      "x": 2560,
-      "y": 5580
+      "x": 3840,
+      "y": 1608
     },
     {
-      "height": 540,
-      "id": "face",
-      "text": "At 72 mm wide, every screen above fits upright, with the keyboard under it, BlackBerry style.\nRough face lengths, guessing about 30 mm for the keyboard plus edges: colour memory LCD about 80 mm, 3.6\" or 3.7\" e-ink about 125 mm. These are guesses until the keyboard is measured.\nSo the screen, not the battery, may set the module's length. The 2.7\" colour memory LCD is the one that keeps it pager-sized; the 3.6\" panels land near phone length.\nOne small board (an RP2040, say) drives the screen and reads the keys, and shows up to the phone as one USB device. The phone has one USB-C port, so that board also needs to pass charging through. Marcin Plaza's Z Flip phone hit the same problem: getting power out of the port took resistor tuning.",
-      "title": "Screen and keyboard on one face",
+      "height": 348,
+      "id": "stack",
+      "text": "Face: the HyperPixel (97 mm tall) with the keyboard under it, BlackBerry style. My rough guess is about 130 mm long by 72 mm wide; measure the keyboard to firm that up.\nBehind the screen: the Pi Zero 2 W, the phone board and the battery. The HyperPixel's 12 mm already includes its header, so a Pi on short pins adds only a few mm.\nWith the screen now the longest part, the phone's battery length matters less: a battery up to the screen's length costs no extra size.",
+      "title": "Fitting it together",
       "type": "text",
       "width": 400,
-      "x": 2560,
-      "y": 4464
+      "x": 3840,
+      "y": 2412
     },
     {
-      "color": "6",
-      "height": 276,
-      "id": "q-screen",
-      "text": "Colour memory LCD, 2.7\" (my pick): colour and fast, smallest module. Not technically e-ink, and lower resolution.\nColour e-ink, 3.6\" Spectra 6: real e-ink colour, but 15 s per change, so mostly a widget page. Near phone length with a keyboard.\nMono e-ink, 3.7\": fast partial refresh and sharp text, no colour. Also near phone length.",
-      "title": "Colour, or fast enough to type on?",
+      "color": "2",
+      "height": 492,
+      "id": "hp-risk",
+      "text": "Power: a lit LCD plus a Pi Zero 2 W probably draws around 1 to 2 W, several times a phone's standby. My guess, not measured. Blank the screen and idle the Pi when the pager is down.\nTwo batteries or one: the Pi can run off the phone over USB, or off the module's battery directly. Running it from the phone's battery needs the phone to supply power through its port.\nUnlock after reboot: unconfirmed whether scrcpy can reach the phone before the first unlock. Keep a way to plug the keyboard straight into the phone.\nscrcpy decoding 800 × 480 video on a Pi Zero 2 W should be fine, but test the lag before building around it.",
+      "title": "Risks: HyperPixel setup",
       "type": "text",
       "width": 400,
-      "x": 2560,
-      "y": 6696
+      "x": 3840,
+      "y": 3216
     },
     {
       "height": 300,
       "id": "metalio",
-      "text": "Set aside for now. Key facts so they aren't lost: it's an ESP32-S31 microcontroller e-reader, not Android, with open MIT firmware (CloudZao/Metalio-E-INK4-Plus), touch, and high-speed USB.\nPlan when it comes back: the phone draws a virtual display through Shizuku and streams changed regions to it over USB, then Wi-Fi.\nThe full notes are in the repo history.",
+      "text": "Set aside for now. Key facts so they aren't lost: it's an ESP32-S31 microcontroller e-reader, not Android, with open MIT firmware (CloudZao/Metalio-E-INK4-Plus), touch, and high-speed USB.\nPlan when it comes back: the phone draws a virtual display and streams changed regions to it over USB, then Wi-Fi.\nThe full notes are in the repo history.",
       "title": "On hold: Metalio",
       "type": "text",
       "width": 400,
       "x": 640,
-      "y": 2232
+      "y": 804
     },
     {
-      "height": 564,
+      "height": 540,
       "id": "plan",
-      "text": "Phase 0, on the Xperia: a dev board driving the chosen screen and keyboard over USB, and a phone app that sends it the time, notifications, calls and texts.\nPhase 1, donor: a cracked Pixel 9 Pro on GrapheneOS. Battery baseline, and the blind PIN test with a USB keyboard.\nPhase 2, screen off: test booting with the panel unplugged, then take it off and measure the bare board and daughterboard.\nPhase 3, layout: the daughterboard on a longer ribbon, and a smaller battery cell, each tested alone.\nPhase 4, one board for screen and keyboard, sized to the module.\nPhase 5, enclosure and antennas: a printed case, then signal checks.\nPhase 6, other screens: a USB-C colour monitor through the display output; the Metalio when it comes back.",
+      "text": "Phase 0, on the Xperia: HyperPixel on a Pi Zero 2 W running scrcpy over Wi-Fi, with the keyboard on the Pi. A working pager screen before any phone surgery.\nPhase 1, donor: a cracked Pixel 9 Pro on GrapheneOS. Battery baseline, and the blind PIN test with a USB keyboard.\nPhase 2, screen off: test booting with the panel unplugged, then take it off and measure the bare board and daughterboard.\nPhase 3, layout: the daughterboard on a longer ribbon, a battery sized to the screen, and the Pi on the phone's USB.\nPhase 4, enclosure and antennas: a printed case around screen, keyboard, Pi, board and battery, then signal checks.\nPhase 5, other screens: a USB-C colour monitor through the display output; the Metalio when it comes back.",
       "title": "Plan: phases",
       "type": "text",
       "width": 400,
@@ -566,20 +595,20 @@
       "y": 0
     },
     {
-      "height": 420,
+      "height": 444,
       "id": "steps",
-      "text": "- [ ] Pick the pager screen and order it with a driver board.\n- [ ] Order a BB Q20-style keyboard and measure it.\n- [ ] Wire both to an RP2040 dev board, and check the Xperia sees the keyboard and can send the board something to draw.\n- [ ] Buy an unlocked Pixel 9 Pro with a cracked screen whose touch still works.\n- [ ] Install GrapheneOS, use it a day with the screen mostly off, then run the phone check.\n- [ ] Reboot it and type the PIN on a USB keyboard without touching the screen.",
+      "text": "- [ ] Order the HyperPixel 4.0 (touch), a Raspberry Pi Zero 2 W with headers, and a BB Q20-style keyboard.\n- [ ] Set up Raspberry Pi OS with the HyperPixel overlay, then install scrcpy on the Pi.\n- [ ] Turn on wireless debugging on the Xperia and run scrcpy --new-display=480x800 from the Pi.\n- [ ] Plug the keyboard into the Pi and check it types on the phone.\n- [ ] Buy an unlocked Pixel 9 Pro with a cracked screen whose touch still works.\n- [ ] Install GrapheneOS, use it a day with the screen mostly off, then run the phone check.",
       "title": "First steps",
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": 1116
+      "y": 804
     },
     {
       "color": "6",
       "height": 204,
       "id": "q-batt",
-      "text": "2 days: the smallest cell, and the shortest module.\n4 to 5 days: about the phone's own battery.\nA week or more: needs the full battery plus strict power settings, so no size saving.",
+      "text": "A day of real use: a battery about the screen's length is plenty, and costs no extra size.\nSeveral days: needs the screen and Pi to sleep hard between uses. Measure the Pi setup's draw before choosing.",
       "title": "How many days per charge?",
       "type": "text",
       "width": 400,
@@ -588,32 +617,32 @@
     },
     {
       "height": 84,
-      "id": "4016049bf82c1f22",
+      "id": "a302bb1315d428d9",
       "text": "",
       "title": "Open questions",
       "type": "text",
       "width": 400,
-      "x": 3200,
-      "y": 6696
+      "x": 1920,
+      "y": 0
     },
     {
       "color": "3",
       "height": 588,
-      "id": "reply-9",
-      "text": "Small colour e-ink exists, but only in slow kinds: every change takes 15 to 20 seconds. That's fine for a widget page but too slow for typing. If colour and speed both matter, a 2.7\" colour memory LCD (reflective, e-ink-like, but not e-ink) is the closest fit, and it keeps the module smallest.\nThe screens compared\nHow screen and keyboard fit on a 72 mm face, and why the screen may set the length\nQWERTY, with a number pad as the fallback\nColour, or fast enough to type on?\nHow many days per charge do you want?\nThe plan and first steps now start with the pager screen and keyboard on the Xperia.\nThe Metalio is on hold, with a short note so the key facts aren't lost. Your notes are carried over word for word.\nColours: cyan is researched facts with sources, orange risks, purple options.",
-      "title": "Reply 9: small e-ink pager screen, Metalio on hold",
+      "id": "reply-10",
+      "text": "The HyperPixel makes the first version much simpler: put a Raspberry Pi Zero 2 W behind it running scrcpy, and you get a real Android screen with touch and keyboard, with no custom phone software. The trade-off is power: it's a lit LCD plus a small computer.\nThe screen\nHow the phone drives it\nThe keyboard\nHow it fits together\nWhat could go wrong\nThe plan and first steps now start with the HyperPixel on the Xperia.\nHow many days per charge do you want? With this screen it decides the battery.\nThe e-ink research and the Metalio notes are in the repo history; the Metalio keeps a short on-hold note. Your notes are carried over word for word.\nColours: cyan is researched facts with sources, orange risks, purple options.",
+      "title": "Reply 10: HyperPixel 4.0 as the pager screen",
       "type": "text",
       "width": 400,
       "x": 0,
-      "y": -1116
+      "y": -804
     }
   ],
   "notegraph": {
     "edited": [],
     "grid": {
-      "height": 1116,
+      "height": 804,
       "width": 640
     },
-    "open": [ "reply-9"]
+    "open": [ "reply-10"]
   }
 }
